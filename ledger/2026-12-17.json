@@ -1,15 +1,12 @@
 {
  "night": "2026-12-17",
- "generated_utc": "2026-12-17T12:44:46+00:00",
+ "generated_utc": "2026-12-17T12:50:49+00:00",
  "window": [
   "2026-12-15",
   "2026-12-17"
  ],
  "n_candidates": 40,
- "errors": [
-  "fast_transient_gvom: Fink tags failed: HTTP 400: \n        fast_transient_gvom is only available from the Livestream service (no API support defined).\n        And you can always retrieve available tags and their API support at https://api.lsst.fink-p",
-  "llm: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}"
- ],
+ "errors": [],
  "candidates": [
   {
    "id": "171339189277687885",
@@ -109,7 +106,7 @@
    "bands": "gir",
    "ra": 149.5211344501,
    "dec": 3.2467565644,
-   "days_since_first": 2.2,
+   "days_since_first": 2.3,
    "days_since_last": 2.2,
    "peak_mag": 22.82,
    "latest_mag": 22.98,
@@ -557,7 +554,7 @@
    "bands": "gr",
    "ra": 151.257200235,
    "dec": 2.0341194973,
-   "days_since_first": 2.2,
+   "days_since_first": 2.3,
    "days_since_last": 2.2,
    "peak_mag": 23.24,
    "latest_mag": 23.35,
@@ -574,7 +571,7 @@
    "bands": "gr",
    "ra": 150.8966710877,
    "dec": 1.8997039849,
-   "days_since_first": 2.2,
+   "days_since_first": 2.3,
    "days_since_last": 2.2,
    "peak_mag": 23.18,
    "latest_mag": 23.39,
@@ -768,6 +765,393 @@
      "reason": "-0.049 mag/day"
     }
    ]
+  },
+  "llm": {
+   "picks": [
+    {
+     "id": "171339190770335755",
+     "reason": "Bright fast-rising multi-band candidate with high rate of change, indicating a young supernova."
+    },
+    {
+     "id": "171339190235037717",
+     "reason": "Well-sampled multi-band light curve spanning several days, ideal for early classification."
+    },
+    {
+     "id": "171339190266495000",
+     "reason": "Good coverage in multiple filters including u-band, showing a significant rising trend."
+    },
+    {
+     "id": "171343531616501938",
+     "reason": "High number of detections across four bands with very recent activity."
+    },
+    {
+     "id": "171339189277687885",
+     "reason": "Early transient detected across multiple bands with a clear photometric evolution."
+    }
+   ],
+   "beliefs": {
+    "171339189277687885": {
+     "SN Ia": 0.45,
+     "SN II": 0.25,
+     "SN Ibc": 0.15,
+     "SLSN": 0.05,
+     "TDE": 0.05,
+     "AGN or variable": 0.03,
+     "other": 0.02
+    },
+    "171343548944220308": {
+     "SN Ia": 0.4,
+     "SN II": 0.3,
+     "SN Ibc": 0.15,
+     "SLSN": 0.05,
+     "TDE": 0.05,
+     "AGN or variable": 0.03,
+     "other": 0.02
+    },
+    "171343530959568948": {
+     "SN Ia": 0.35,
+     "SN II": 0.35,
+     "SN Ibc": 0.15,
+     "SLSN": 0.05,
+     "TDE": 0.05,
+     "AGN or variable": 0.03,
+     "other": 0.02
+    },
+    "171343549062709354": {
+     "SN Ia": 0.4,
+     "SN II": 0.3,
+     "SN Ibc": 0.15,
+     "SLSN": 0.05,
+     "TDE": 0.05,
+     "AGN or variable": 0.03,
+     "other": 0.02
+    },
+    "171343548563587279": {
+     "SN Ia": 0.4,
+     "SN II": 0.3,
+     "SN Ibc": 0.15,
+     "SLSN": 0.05,
+     "TDE": 0.05,
+     "AGN or variable": 0.03,
+     "other": 0.02
+    },
+    "171343545862455335": {
+     "SN Ia": 0.45,
+     "SN II": 0.25,
+     "SN Ibc": 0.15,
+     "SLSN": 0.05,
+     "TDE": 0.05,
+     "AGN or variable": 0.03,
+     "other": 0.02
+    },
+    "171343531616501938": {
+     "SN Ia": 0.5,
+     "SN II": 0.2,
+     "SN Ibc": 0.15,
+     "SLSN": 0.05,
+     "TDE": 0.05,
+     "AGN or variable": 0.03,
+     "other": 0.02
+    },
+    "171343548593995789": {
+     "SN Ia": 0.4,
+     "SN II": 0.3,
+     "SN Ibc": 0.15,
+     "SLSN": 0.05,
+     "TDE": 0.05,
+     "AGN or variable": 0.03,
+     "other": 0.02
+    },
+    "171343548575121515": {
+     "SN Ia": 0.4,
+     "SN II": 0.3,
+     "SN Ibc": 0.15,
+     "SLSN": 0.05,
+     "TDE": 0.05,
+     "AGN or variable": 0.03,
+     "other": 0.02
+    },
+    "171343548581937187": {
+     "SN Ia": 0.4,
+     "SN II": 0.3,
+     "SN Ibc": 0.15,
+     "SLSN": 0.05,
+     "TDE": 0.05,
+     "AGN or variable": 0.03,
+     "other": 0.02
+    },
+    "171343548522168437": {
+     "SN Ia": 0.4,
+     "SN II": 0.3,
+     "SN Ibc": 0.15,
+     "SLSN": 0.05,
+     "TDE": 0.05,
+     "AGN or variable": 0.03,
+     "other": 0.02
+    },
+    "171343548536324240": {
+     "SN Ia": 0.4,
+     "SN II": 0.3,
+     "SN Ibc": 0.15,
+     "SLSN": 0.05,
+     "TDE": 0.05,
+     "AGN or variable": 0.03,
+     "other": 0.02
+    },
+    "171339190266495000": {
+     "SN Ia": 0.45,
+     "SN II": 0.2,
+     "SN Ibc": 0.15,
+     "SLSN": 0.1,
+     "TDE": 0.05,
+     "AGN or variable": 0.03,
+     "other": 0.02
+    },
+    "171343548435136558": {
+     "SN Ia": 0.4,
+     "SN II": 0.3,
+     "SN Ibc": 0.15,
+     "SLSN": 0.05,
+     "TDE": 0.05,
+     "AGN or variable": 0.03,
+     "other": 0.02
+    },
+    "171343548580364376": {
+     "SN Ia": 0.4,
+     "SN II": 0.3,
+     "SN Ibc": 0.15,
+     "SLSN": 0.05,
+     "TDE": 0.05,
+     "AGN or variable": 0.03,
+     "other": 0.02
+    },
+    "171343548609200190": {
+     "SN Ia": 0.4,
+     "SN II": 0.3,
+     "SN Ibc": 0.15,
+     "SLSN": 0.05,
+     "TDE": 0.05,
+     "AGN or variable": 0.03,
+     "other": 0.02
+    },
+    "171343548409970705": {
+     "SN Ia": 0.4,
+     "SN II": 0.3,
+     "SN Ibc": 0.15,
+     "SLSN": 0.05,
+     "TDE": 0.05,
+     "AGN or variable": 0.03,
+     "other": 0.02
+    },
+    "171343548120039457": {
+     "SN Ia": 0.4,
+     "SN II": 0.3,
+     "SN Ibc": 0.15,
+     "SLSN": 0.05,
+     "TDE": 0.05,
+     "AGN or variable": 0.03,
+     "other": 0.02
+    },
+    "171343548305637488": {
+     "SN Ia": 0.4,
+     "SN II": 0.3,
+     "SN Ibc": 0.15,
+     "SLSN": 0.05,
+     "TDE": 0.05,
+     "AGN or variable": 0.03,
+     "other": 0.02
+    },
+    "171343548310880360": {
+     "SN Ia": 0.4,
+     "SN II": 0.3,
+     "SN Ibc": 0.15,
+     "SLSN": 0.05,
+     "TDE": 0.05,
+     "AGN or variable": 0.03,
+     "other": 0.02
+    },
+    "171343548533702791": {
+     "SN Ia": 0.4,
+     "SN II": 0.3,
+     "SN Ibc": 0.15,
+     "SLSN": 0.05,
+     "TDE": 0.05,
+     "AGN or variable": 0.03,
+     "other": 0.02
+    },
+    "171343548257927242": {
+     "SN Ia": 0.4,
+     "SN II": 0.3,
+     "SN Ibc": 0.15,
+     "SLSN": 0.05,
+     "TDE": 0.05,
+     "AGN or variable": 0.03,
+     "other": 0.02
+    },
+    "171343548611297389": {
+     "SN Ia": 0.4,
+     "SN II": 0.3,
+     "SN Ibc": 0.15,
+     "SLSN": 0.05,
+     "TDE": 0.05,
+     "AGN or variable": 0.03,
+     "other": 0.02
+    },
+    "171343548573548692": {
+     "SN Ia": 0.4,
+     "SN II": 0.3,
+     "SN Ibc": 0.15,
+     "SLSN": 0.05,
+     "TDE": 0.05,
+     "AGN or variable": 0.03,
+     "other": 0.02
+    },
+    "171343548077572158": {
+     "SN Ia": 0.4,
+     "SN II": 0.3,
+     "SN Ibc": 0.15,
+     "SLSN": 0.05,
+     "TDE": 0.05,
+     "AGN or variable": 0.03,
+     "other": 0.02
+    },
+    "171343547899314266": {
+     "SN Ia": 0.4,
+     "SN II": 0.3,
+     "SN Ibc": 0.15,
+     "SLSN": 0.05,
+     "TDE": 0.05,
+     "AGN or variable": 0.03,
+     "other": 0.02
+    },
+    "171343548055552008": {
+     "SN Ia": 0.4,
+     "SN II": 0.3,
+     "SN Ibc": 0.15,
+     "SLSN": 0.05,
+     "TDE": 0.05,
+     "AGN or variable": 0.03,
+     "other": 0.02
+    },
+    "171339190235037717": {
+     "SN Ia": 0.45,
+     "SN II": 0.2,
+     "SN Ibc": 0.15,
+     "SLSN": 0.1,
+     "TDE": 0.05,
+     "AGN or variable": 0.03,
+     "other": 0.02
+    },
+    "171339190770335755": {
+     "SN Ia": 0.5,
+     "SN II": 0.2,
+     "SN Ibc": 0.15,
+     "SLSN": 0.08,
+     "TDE": 0.04,
+     "AGN or variable": 0.02,
+     "other": 0.01
+    },
+    "171343547223507022": {
+     "SN Ia": 0.4,
+     "SN II": 0.3,
+     "SN Ibc": 0.15,
+     "SLSN": 0.05,
+     "TDE": 0.05,
+     "AGN or variable": 0.03,
+     "other": 0.02
+    },
+    "171343547805990958": {
+     "SN Ia": 0.4,
+     "SN II": 0.3,
+     "SN Ibc": 0.15,
+     "SLSN": 0.05,
+     "TDE": 0.05,
+     "AGN or variable": 0.03,
+     "other": 0.02
+    },
+    "171343545794297871": {
+     "SN Ia": 0.4,
+     "SN II": 0.3,
+     "SN Ibc": 0.15,
+     "SLSN": 0.05,
+     "TDE": 0.05,
+     "AGN or variable": 0.03,
+     "other": 0.02
+    },
+    "171343545640681488": {
+     "SN Ia": 0.4,
+     "SN II": 0.3,
+     "SN Ibc": 0.15,
+     "SLSN": 0.05,
+     "TDE": 0.05,
+     "AGN or variable": 0.03,
+     "other": 0.02
+    },
+    "171343547498234038": {
+     "SN Ia": 0.4,
+     "SN II": 0.3,
+     "SN Ibc": 0.15,
+     "SLSN": 0.05,
+     "TDE": 0.05,
+     "AGN or variable": 0.03,
+     "other": 0.02
+    },
+    "171343547139096703": {
+     "SN Ia": 0.4,
+     "SN II": 0.3,
+     "SN Ibc": 0.15,
+     "SLSN": 0.05,
+     "TDE": 0.05,
+     "AGN or variable": 0.03,
+     "other": 0.02
+    },
+    "171343547179466840": {
+     "SN Ia": 0.4,
+     "SN II": 0.3,
+     "SN Ibc": 0.15,
+     "SLSN": 0.05,
+     "TDE": 0.05,
+     "AGN or variable": 0.03,
+     "other": 0.02
+    },
+    "171343547195719793": {
+     "SN Ia": 0.4,
+     "SN II": 0.3,
+     "SN Ibc": 0.15,
+     "SLSN": 0.05,
+     "TDE": 0.05,
+     "AGN or variable": 0.03,
+     "other": 0.02
+    },
+    "171343547224031363": {
+     "SN Ia": 0.4,
+     "SN II": 0.3,
+     "SN Ibc": 0.15,
+     "SLSN": 0.05,
+     "TDE": 0.05,
+     "AGN or variable": 0.03,
+     "other": 0.02
+    },
+    "171343547348811898": {
+     "SN Ia": 0.4,
+     "SN II": 0.3,
+     "SN Ibc": 0.15,
+     "SLSN": 0.05,
+     "TDE": 0.05,
+     "AGN or variable": 0.03,
+     "other": 0.02
+    },
+    "171343547257061508": {
+     "SN Ia": 0.4,
+     "SN II": 0.3,
+     "SN Ibc": 0.15,
+     "SLSN": 0.05,
+     "TDE": 0.05,
+     "AGN or variable": 0.03,
+     "other": 0.02
+    }
+   },
+   "model": "gemini-3.5-flash-lite"
   }
  }
 }
