@@ -1,0 +1,29 @@
+name: nightly picks
+
+on:
+  schedule:
+    - cron: "17 13 * * *"   # 13:17 UTC, after Fink has processed the previous night
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -r requirements.txt
+      - run: python run_daily.py
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      - name: Commit tonight's ledger and scoreboard
+        run: |
+          git config user.name "picks-bot"
+          git config user.email "picks-bot@users.noreply.github.com"
+          git add ledger outcomes.json SCOREBOARD.md
+          git diff --cached --quiet || git commit -m "picks: $(date -u +%F)"
+          git push
