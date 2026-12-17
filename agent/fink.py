@@ -23,7 +23,6 @@ CANDIDATE_TAGS = [
     "most_likely_sn",
     "early_snia_candidate",
     "sn_near_galaxy_candidate",
-    "fast_transient_gvom",
     "hostless_candidate",
 ]
 
