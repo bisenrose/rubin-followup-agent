@@ -59,7 +59,7 @@ def llm_policy(cands: list[dict], lessons: str) -> dict | None:
     prompt = PROMPT.format(k=min(K, len(cands)), lessons=lessons or "(none yet)", table=table,
                            classes=json.dumps(CLASSES))
     client = genai.Client(api_key=key)
-    model = os.getenv("GEMINI_MODEL", "gemini-2.5-flash")
+    model = os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite")
     resp = client.models.generate_content(
         model=model, contents=prompt,
         config=types.GenerateContentConfig(temperature=0.0, response_mime_type="application/json"))
