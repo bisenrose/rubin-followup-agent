@@ -69,35 +69,64 @@ def brier(probs: dict, truth: str) -> float:
     return sum((float(probs.get(c, 0.0)) - (1.0 if c == truth else 0.0)) ** 2 for c in CLASSES)
 
 
+def _variety(beliefs: dict, ids: set) -> float | None:
+    """Share of distinct probability vectors among these ids (1.0 = all different, low = one default copied)."""
+    vecs = [tuple(round(v, 2) for v in sorted(beliefs[i].values())) + tuple(sorted(beliefs[i]))
+            for i in ids if i in beliefs]
+    return len(set(vecs)) / len(vecs) if vecs else None
+
+
 def scoreboard(ledgers: list[dict], outcomes: dict) -> str:
-    rows, on, off = {}, [], []
+    rows = {}
+    brier_sets = {"beliefs": ([], []), "beliefs_joint": ([], [])}  # (on-path, off-path)
+    variety = {"beliefs": ([], []), "beliefs_joint": ([], [])}
     for L in ledgers:
+        mags = {c["id"]: c.get("peak_mag") for c in L["candidates"]}
         for name, pol in L["policies"].items():
-            r = rows.setdefault(name, {"nights": 0, "picks": 0, "classified": 0, "rare": 0})
+            r = rows.setdefault(name, {"nights": 0, "picks": 0, "bright": 0, "classified": 0, "rare": 0})
             r["nights"] += 1
             for p in pol.get("picks", []):
                 r["picks"] += 1
+                r["bright"] += (mags.get(p["id"]) or 99) < 20
                 cls = outcomes.get(p["id"], {}).get("class")
                 if cls:
                     r["classified"] += 1
                     r["rare"] += cls in {"SLSN", "TDE", "SN Ibc"}
         llm = L["policies"].get("llm", {})
+        if llm and llm.get("belief_calls") != 2:  # nights before the two-call change: beliefs came from the picking call
+            llm = {**llm, "beliefs_joint": llm.get("beliefs", {}), "beliefs": {}}
         picked = {p["id"] for p in llm.get("picks", [])}
-        for oid, probs in llm.get("beliefs", {}).items():
-            cls = outcomes.get(oid, {}).get("class")
-            if cls:
-                (on if oid in picked else off).append(brier(probs, cls))
+        for key in brier_sets:
+            bel = llm.get(key, {})
+            if not bel:
+                continue
+            skipped = set(bel) - picked
+            for slot, ids in ((0, picked), (1, skipped)):
+                v = _variety(bel, ids)
+                if v is not None:
+                    variety[key][slot].append(v)
+            for oid, probs in bel.items():
+                cls = outcomes.get(oid, {}).get("class")
+                if cls:
+                    brier_sets[key][0 if oid in picked else 1].append(brier(probs, cls))
+    mean = lambda xs, f=".3f": f"{sum(xs) / len(xs):{f}} (n={len(xs)})" if xs else "not enough data yet"
     lines = ["# Scoreboard", "",
              f"Updated {datetime.now(timezone.utc).strftime('%Y-%m-%d %H:%M UTC')}. "
              f"{len(ledgers)} nights logged; {sum(1 for o in outcomes.values() if o.get('class'))} candidates now have a TNS class.", "",
-             "| Policy | Nights | Picks | Picks later classified | Rare classes found |", "| --- | --- | --- | --- | --- |"]
+             "| Policy | Nights | Picks | Picks brighter than 20 mag | Picks later classified | Rare classes found |",
+             "| --- | --- | --- | --- | --- | --- |"]
     for name, r in sorted(rows.items()):
-        lines.append(f"| {name} | {r['nights']} | {r['picks']} | {r['classified']} | {r['rare']} |")
-    mean = lambda xs: f"{sum(xs) / len(xs):.3f} (n={len(xs)})" if xs else "not enough data yet"
+        lines.append(f"| {name} | {r['nights']} | {r['picks']} | {r['bright']} | {r['classified']} | {r['rare']} |")
     lines += ["", "## LLM beliefs: picked vs skipped objects", "",
-              "Brier score of the LLM's class probabilities (lower is better), on objects it picked (on-path) "
-              "and on objects it skipped (off-path).", "",
-              f"- On-path: {mean(on)}", f"- Off-path: {mean(off)}", ""]
+              "`beliefs` come from a separate call that only classifies; `beliefs_joint` are stated in the same call that picks.", "",
+              "Belief variety: share of distinct probability vectors (1.00 = every object judged separately; "
+              "low = one default answer reused). Averaged over nights.", "",
+              "| Beliefs | Variety, picked | Variety, skipped | Brier, picked (on-path) | Brier, skipped (off-path) |",
+              "| --- | --- | --- | --- | --- |"]
+    for key in brier_sets:
+        lines.append(f"| {key} | {mean(variety[key][0], '.2f')} | {mean(variety[key][1], '.2f')} | "
+                     f"{mean(brier_sets[key][0])} | {mean(brier_sets[key][1])} |")
+    lines += ["", "Brier score: lower is better; computed only for objects that TNS has since classified.", ""]
     return "\n".join(lines)
 
 

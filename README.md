@@ -8,17 +8,23 @@ The LLM policy also writes down its class beliefs for **every** candidate, inclu
 allows the project's core question to be measured: does an agent that learns only from the outcomes of its own
 picks get better on what it picks while staying wrong about what it skips?
 
+The first night already hinted at this: the agent gave tailored probabilities to all 5 objects it picked, but
+reused one default answer for 33 of the 35 it skipped. To tell real neglect apart from a lazy long answer, the
+agent now classifies every candidate in a **separate call with no picking involved**, then picks in a second
+call. The scoreboard compares the two (belief variety and Brier score, picked vs skipped).
+
 **[Scoreboard →](SCOREBOARD.md)** · **[Daily picks →](ledger/)**
 
 ## How it works
 
 ```
 Fink/LSST API (public, ~12 h after each night)
-   │  new alerts carrying any of 7 Fink tags (TNS-based tags excluded so answers can't leak)
+   │  new alerts carrying any of 6 Fink tags (TNS-based tags excluded so answers can't leak)
+   │  alerts within 2" merged into one object; each tag gets a fair share of the 40 slots
    ▼
 light curves ──► per-object summary (detections, bands, peak and latest mag, rise/decline rate, Fink tags)
    ▼
-policies ──► random · brightest · fastest-rising · LLM (Gemini; picks + beliefs on every candidate)
+policies ──► random · brightest · fastest-rising · LLM (Gemini; call 1 beliefs on every candidate, call 2 picks)
    ▼
 ledger/YYYY-MM-DD.json  (committed daily; the git history is the timestamp)
    ▼

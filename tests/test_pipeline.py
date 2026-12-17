@@ -32,3 +32,41 @@ def test_tns_class_mapping():
     assert score.tns_class("SN IIn") == "SN II"
     assert score.tns_class("TDE-H") == "TDE"
     assert score.tns_class(None) is None
+
+
+def test_merge_duplicates_folds_close_pairs():
+    tags = {"a": {"t1", "t2"}, "b": {"t1"}, "c": {"t1"}}
+    pos = {"a": (149.28992, 1.01179), "b": (149.28968, 1.01210), "c": (150.0, 2.0)}  # a-b ~1.4 arcsec apart
+    kept, aliases = run_daily.merge_duplicates(tags, pos)
+    assert set(kept) == {"a", "c"} and aliases == {"a": ["b"]}
+
+
+def test_quotas_give_every_tag_room():
+    tags = {f"x{i}": {"busy"} for i in range(50)} | {"q1": {"quiet"}, "q2": {"quiet"}}
+    chosen = run_daily.select_with_quotas(tags, ["busy", "quiet"], 10)
+    assert len(chosen) == 10 and {"q1", "q2"} <= set(chosen)
+
+
+def test_variety_detects_copied_default():
+    same = {"SN Ia": 0.4, "SN II": 0.6}
+    bel = {"1": same, "2": dict(same), "3": dict(same), "4": {"SN Ia": 0.9, "SN II": 0.1}}
+    assert score._variety(bel, {"1", "2", "3", "4"}) == 0.5
+
+
+def test_llm_policy_two_calls(monkeypatch):
+    import sys, types
+    from agent import policies
+    fake = types.ModuleType("google.genai"); fake.Client = lambda api_key: None
+    monkeypatch.setitem(sys.modules, "google", types.ModuleType("google"))
+    monkeypatch.setitem(sys.modules, "google.genai", fake)
+    monkeypatch.setenv("GEMINI_API_KEY", "x")
+    calls = []
+    def ask(client, model, prompt):
+        calls.append(prompt)
+        b = {"1": {"SN Ia": 2, "SN II": 2}, "9": {"SN Ia": 1}}  # unnormalised + unknown id
+        return {"beliefs": b} if len(calls) == 1 else {"beliefs": b, "picks": [{"id": "1", "reason": "r"}, {"id": "9"}]}
+    monkeypatch.setattr(policies, "_ask", ask)
+    out = policies.llm_policy([{"id": "1"}, {"id": "2"}], "")
+    assert len(calls) == 2 and "picks" not in calls[0].split("Return JSON")[1]
+    assert out["beliefs"]["1"]["SN Ia"] == 0.5 and "9" not in out["beliefs"]
+    assert [p["id"] for p in out["picks"]] == ["1"] and "beliefs_joint" in out
