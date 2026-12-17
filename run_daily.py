@@ -69,7 +69,7 @@ def main() -> None:
                 record["policies"]["llm"] = llm
         except Exception as e:  # keep the nightly log even if the LLM call fails
             record["errors"].append(f"llm: {e}")
-
+    (ROOT / "ledger").mkdir(exist_ok=True)
     (ROOT / "ledger" / f"{night}.json").write_text(json.dumps(record, indent=1))
     ledgers = score.load_ledgers()
     outcomes = score.update_outcomes(ledgers)
