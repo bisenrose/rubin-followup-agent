@@ -1,6 +1,6 @@
 {
  "night": "2026-12-17",
- "generated_utc": "2026-12-17T13:21:08+00:00",
+ "generated_utc": "2026-12-17T18:29:49+00:00",
  "window": [
   "2026-12-15",
   "2026-12-17"
@@ -28,8 +28,8 @@
    "bands": "irz",
    "ra": 54.2350198654,
    "dec": -28.2909945625,
-   "days_since_first": 3.2,
-   "days_since_last": 0.4,
+   "days_since_first": 3.5,
+   "days_since_last": 0.6,
    "peak_mag": 22.25,
    "latest_mag": 22.46,
    "latest_band": "i",
@@ -47,8 +47,8 @@
    "bands": "giru",
    "ra": 149.8446904425,
    "dec": 3.6690498615,
-   "days_since_first": 3.2,
-   "days_since_last": 0.2,
+   "days_since_first": 3.5,
+   "days_since_last": 0.5,
    "peak_mag": 22.38,
    "latest_mag": 22.93,
    "latest_band": "r",
@@ -66,8 +66,8 @@
    "bands": "giru",
    "ra": 150.4990796725,
    "dec": 1.3891390471,
-   "days_since_first": 3.2,
-   "days_since_last": 0.2,
+   "days_since_first": 3.5,
+   "days_since_last": 0.5,
    "peak_mag": 22.83,
    "latest_mag": 22.83,
    "latest_band": "r",
@@ -85,8 +85,8 @@
    "bands": "gru",
    "ra": 149.2603632285,
    "dec": 3.4501088334,
-   "days_since_first": 3.2,
-   "days_since_last": 0.3,
+   "days_since_first": 3.5,
+   "days_since_last": 0.5,
    "peak_mag": 22.22,
    "latest_mag": 22.22,
    "latest_band": "r",
@@ -104,8 +104,8 @@
    "bands": "girz",
    "ra": 149.6724490908,
    "dec": 3.0466685442,
-   "days_since_first": 2.3,
-   "days_since_last": 2.3,
+   "days_since_first": 2.5,
+   "days_since_last": 2.5,
    "peak_mag": 22.49,
    "latest_mag": 23.08,
    "latest_band": "i"
@@ -121,8 +121,8 @@
    "bands": "girz",
    "ra": 150.6457958457,
    "dec": 3.7942880384,
-   "days_since_first": 2.3,
-   "days_since_last": 0.3,
+   "days_since_first": 2.5,
+   "days_since_last": 0.5,
    "peak_mag": 21.5,
    "latest_mag": 22.36,
    "latest_band": "g"
@@ -138,8 +138,8 @@
    "bands": "irz",
    "ra": 52.5363857086,
    "dec": -29.822485891,
-   "days_since_first": 48.4,
-   "days_since_last": 0.4,
+   "days_since_first": 48.6,
+   "days_since_last": 0.6,
    "peak_mag": 18.74,
    "latest_mag": 18.74,
    "latest_band": "i",
@@ -157,8 +157,8 @@
    "bands": "iz",
    "ra": 35.3909730459,
    "dec": -5.8119222437,
-   "days_since_first": 42.4,
-   "days_since_last": 0.4,
+   "days_since_first": 42.6,
+   "days_since_last": 0.6,
    "peak_mag": 19.83,
    "latest_mag": 19.92,
    "latest_band": "i",
@@ -176,8 +176,8 @@
    "bands": "girz",
    "ra": 8.1805579689,
    "dec": -44.0774850224,
-   "days_since_first": 20.3,
-   "days_since_last": 0.5,
+   "days_since_first": 20.5,
+   "days_since_last": 0.7,
    "peak_mag": 18.02,
    "latest_mag": 18.09,
    "latest_band": "i",
@@ -194,8 +194,8 @@
    "bands": "gir",
    "ra": 62.14176542,
    "dec": -46.7951328102,
-   "days_since_first": 301.5,
-   "days_since_last": 2.4,
+   "days_since_first": 301.7,
+   "days_since_last": 2.6,
    "peak_mag": 18.5,
    "latest_mag": 18.66,
    "latest_band": "g",
@@ -212,8 +212,8 @@
    "bands": "g",
    "ra": 58.8922058927,
    "dec": -47.904669258,
-   "days_since_first": 300.5,
-   "days_since_last": 2.4,
+   "days_since_first": 300.7,
+   "days_since_last": 2.6,
    "peak_mag": 15.67,
    "latest_mag": 19.16,
    "latest_band": "g",
@@ -230,8 +230,8 @@
    "bands": "giuz",
    "ra": 148.9607427828,
    "dec": 3.0288143773,
-   "days_since_first": 301.4,
-   "days_since_last": 1.3,
+   "days_since_first": 301.6,
+   "days_since_last": 1.5,
    "peak_mag": 19.16,
    "latest_mag": 19.88,
    "latest_band": "z",
@@ -249,8 +249,8 @@
    "bands": "irz",
    "ra": 51.9569335928,
    "dec": -28.8103293085,
-   "days_since_first": 3.2,
-   "days_since_last": 0.4,
+   "days_since_first": 3.5,
+   "days_since_last": 0.6,
    "peak_mag": 21.15,
    "latest_mag": 21.22,
    "latest_band": "i",
@@ -268,8 +268,8 @@
    "bands": "gir",
    "ra": 150.9448665108,
    "dec": 2.6457533275,
-   "days_since_first": 2.3,
-   "days_since_last": 0.3,
+   "days_since_first": 2.5,
+   "days_since_last": 0.5,
    "peak_mag": 22.54,
    "latest_mag": 22.93,
    "latest_band": "r",
@@ -290,8 +290,8 @@
    "bands": "i",
    "ra": 150.2149813994,
    "dec": 3.8255495947,
-   "days_since_first": 2.3,
-   "days_since_last": 2.3,
+   "days_since_first": 2.5,
+   "days_since_last": 2.5,
    "peak_mag": 22.22,
    "latest_mag": 22.53,
    "latest_band": "i",
@@ -311,8 +311,8 @@
    "bands": "i",
    "ra": 149.361334982,
    "dec": 2.8550908297,
-   "days_since_first": 2.3,
-   "days_since_last": 2.3,
+   "days_since_first": 2.5,
+   "days_since_last": 2.5,
    "peak_mag": 22.57,
    "latest_mag": 22.86,
    "latest_band": "i"
@@ -328,8 +328,8 @@
    "bands": "i",
    "ra": 150.6357018281,
    "dec": 2.55184742,
-   "days_since_first": 2.3,
-   "days_since_last": 2.3,
+   "days_since_first": 2.5,
+   "days_since_last": 2.5,
    "peak_mag": 22.42,
    "latest_mag": 22.62,
    "latest_band": "i",
@@ -348,8 +348,8 @@
    "bands": "i",
    "ra": 148.6784428481,
    "dec": 1.190329627,
-   "days_since_first": 2.3,
-   "days_since_last": 2.3,
+   "days_since_first": 2.5,
+   "days_since_last": 2.5,
    "peak_mag": 22.3,
    "latest_mag": 22.3,
    "latest_band": "i"
@@ -365,8 +365,8 @@
    "bands": "i",
    "ra": 148.9280930404,
    "dec": 2.2978630076,
-   "days_since_first": 2.3,
-   "days_since_last": 2.3,
+   "days_since_first": 2.5,
+   "days_since_last": 2.5,
    "peak_mag": 22.2,
    "latest_mag": 22.49,
    "latest_band": "i",
@@ -386,8 +386,8 @@
    "bands": "i",
    "ra": 149.3298192693,
    "dec": 1.7279159923,
-   "days_since_first": 2.3,
-   "days_since_last": 2.3,
+   "days_since_first": 2.5,
+   "days_since_last": 2.5,
    "peak_mag": 22.25,
    "latest_mag": 22.31,
    "latest_band": "i"
@@ -403,8 +403,8 @@
    "bands": "i",
    "ra": 150.9837240555,
    "dec": 1.5205744298,
-   "days_since_first": 2.3,
-   "days_since_last": 2.3,
+   "days_since_first": 2.5,
+   "days_since_last": 2.5,
    "peak_mag": 22.32,
    "latest_mag": 22.64,
    "latest_band": "i",
@@ -423,8 +423,8 @@
    "bands": "i",
    "ra": 151.3232935122,
    "dec": 1.1211062973,
-   "days_since_first": 2.3,
-   "days_since_last": 2.3,
+   "days_since_first": 2.5,
+   "days_since_last": 2.5,
    "peak_mag": 22.01,
    "latest_mag": 22.01,
    "latest_band": "i"
@@ -440,8 +440,8 @@
    "bands": "i",
    "ra": 149.4687678351,
    "dec": 2.0734554474,
-   "days_since_first": 2.3,
-   "days_since_last": 2.3,
+   "days_since_first": 2.5,
+   "days_since_last": 2.5,
    "peak_mag": 22.45,
    "latest_mag": 22.48,
    "latest_band": "i",
@@ -460,8 +460,8 @@
    "bands": "i",
    "ra": 149.1019897425,
    "dec": 1.706691551,
-   "days_since_first": 2.3,
-   "days_since_last": 2.3,
+   "days_since_first": 2.5,
+   "days_since_last": 2.5,
    "peak_mag": 22.32,
    "latest_mag": 22.59,
    "latest_band": "i"
@@ -477,8 +477,8 @@
    "bands": "i",
    "ra": 150.598240562,
    "dec": 2.735988154,
-   "days_since_first": 2.3,
-   "days_since_last": 2.3,
+   "days_since_first": 2.5,
+   "days_since_last": 2.5,
    "peak_mag": 22.34,
    "latest_mag": 22.65,
    "latest_band": "i",
@@ -497,8 +497,8 @@
    "bands": "i",
    "ra": 151.2097132571,
    "dec": 2.8736156818,
-   "days_since_first": 2.3,
-   "days_since_last": 2.3,
+   "days_since_first": 2.5,
+   "days_since_last": 2.5,
    "peak_mag": 22.28,
    "latest_mag": 22.31,
    "latest_band": "i",
@@ -517,8 +517,8 @@
    "bands": "i",
    "ra": 150.2777967934,
    "dec": 2.3131022529,
-   "days_since_first": 2.3,
-   "days_since_last": 2.3,
+   "days_since_first": 2.5,
+   "days_since_last": 2.5,
    "peak_mag": 22.37,
    "latest_mag": 22.38,
    "latest_band": "i",
@@ -537,8 +537,8 @@
    "bands": "i",
    "ra": 150.7882274321,
    "dec": 2.3732163322,
-   "days_since_first": 2.3,
-   "days_since_last": 2.3,
+   "days_since_first": 2.5,
+   "days_since_last": 2.5,
    "peak_mag": 22.21,
    "latest_mag": 22.37,
    "latest_band": "i",
@@ -557,8 +557,8 @@
    "bands": "i",
    "ra": 148.3112386341,
    "dec": 2.1774047305,
-   "days_since_first": 2.3,
-   "days_since_last": 2.3,
+   "days_since_first": 2.5,
+   "days_since_last": 2.5,
    "peak_mag": 22.28,
    "latest_mag": 22.38,
    "latest_band": "i"
@@ -574,8 +574,8 @@
    "bands": "i",
    "ra": 149.121510005,
    "dec": 3.0868932841,
-   "days_since_first": 2.3,
-   "days_since_last": 2.3,
+   "days_since_first": 2.5,
+   "days_since_last": 2.5,
    "peak_mag": 22.06,
    "latest_mag": 22.42,
    "latest_band": "i",
@@ -594,8 +594,8 @@
    "bands": "i",
    "ra": 150.726681851,
    "dec": 2.2358736232,
-   "days_since_first": 2.3,
-   "days_since_last": 2.3,
+   "days_since_first": 2.5,
+   "days_since_last": 2.5,
    "peak_mag": 21.73,
    "latest_mag": 21.93,
    "latest_band": "i"
@@ -611,8 +611,8 @@
    "bands": "i",
    "ra": 148.921437758,
    "dec": 3.2466938858,
-   "days_since_first": 2.3,
-   "days_since_last": 2.3,
+   "days_since_first": 2.5,
+   "days_since_last": 2.5,
    "peak_mag": 21.87,
    "latest_mag": 21.92,
    "latest_band": "i"
@@ -628,8 +628,8 @@
    "bands": "i",
    "ra": 149.3303020498,
    "dec": 1.7275749131,
-   "days_since_first": 2.3,
-   "days_since_last": 2.3,
+   "days_since_first": 2.5,
+   "days_since_last": 2.5,
    "peak_mag": 22.21,
    "latest_mag": 22.44,
    "latest_band": "i"
@@ -645,8 +645,8 @@
    "bands": "i",
    "ra": 151.0575787223,
    "dec": 2.2330191215,
-   "days_since_first": 2.3,
-   "days_since_last": 2.3,
+   "days_since_first": 2.5,
+   "days_since_last": 2.5,
    "peak_mag": 22.39,
    "latest_mag": 22.51,
    "latest_band": "i"
@@ -662,8 +662,8 @@
    "bands": "i",
    "ra": 151.1713153248,
    "dec": 1.4243272972,
-   "days_since_first": 2.3,
-   "days_since_last": 2.3,
+   "days_since_first": 2.5,
+   "days_since_last": 2.5,
    "peak_mag": 21.51,
    "latest_mag": 21.61,
    "latest_band": "i"
@@ -679,8 +679,8 @@
    "bands": "i",
    "ra": 149.9288513969,
    "dec": 2.5609783626,
-   "days_since_first": 2.3,
-   "days_since_last": 2.3,
+   "days_since_first": 2.5,
+   "days_since_last": 2.5,
    "peak_mag": 22.51,
    "latest_mag": 22.95,
    "latest_band": "i"
@@ -696,8 +696,8 @@
    "bands": "z",
    "ra": 150.7262749795,
    "dec": 2.2326882754,
-   "days_since_first": 2.3,
-   "days_since_last": 2.3,
+   "days_since_first": 2.5,
+   "days_since_last": 2.5,
    "peak_mag": 21.78,
    "latest_mag": 21.78,
    "latest_band": "z"
@@ -713,8 +713,8 @@
    "bands": "gz",
    "ra": 151.2110133418,
    "dec": 2.8724129545,
-   "days_since_first": 2.3,
-   "days_since_last": 2.3,
+   "days_since_first": 2.5,
+   "days_since_last": 2.5,
    "peak_mag": 22.18,
    "latest_mag": 23.33,
    "latest_band": "g",
@@ -733,8 +733,8 @@
    "bands": "grz",
    "ra": 149.0299780551,
    "dec": 2.2984851469,
-   "days_since_first": 2.3,
-   "days_since_last": 2.3,
+   "days_since_first": 2.5,
+   "days_since_last": 2.5,
    "peak_mag": 22.48,
    "latest_mag": 23.0,
    "latest_band": "r",
@@ -753,8 +753,8 @@
    "bands": "grz",
    "ra": 149.4796805867,
    "dec": 3.1798607695,
-   "days_since_first": 2.3,
-   "days_since_last": 2.3,
+   "days_since_first": 2.5,
+   "days_since_last": 2.5,
    "peak_mag": 22.69,
    "latest_mag": 23.08,
    "latest_band": "r",
@@ -839,393 +839,752 @@
   "llm": {
    "model": "gemini-3.5-flash-lite",
    "belief_calls": 2,
-   "picks": [
-    {
-     "id": "171264332352454737",
-     "reason": "Bright, rapidly brightening extragalactic transient with a high rate of flux increase."
-    },
-    {
-     "id": "171141216594821185",
-     "reason": "Bright sub-20 mag candidate showing steady brightening behaviour."
-    },
-    {
-     "id": "171339189293416518",
-     "reason": "Hostless candidate, making it an interesting target for young supernovae or unusual transients."
-    },
-    {
-     "id": "171339190770335755",
-     "reason": "Young extragalactic candidate with a significant negative magnitude per day rate."
-    },
-    {
-     "id": "171343531616501938",
-     "reason": "Relatively bright early discovery with multi-band coverage."
-    }
-   ],
-   "beliefs_joint": {
+   "beliefs": {
     "171339189277687885": {
-     "SN Ia": 0.45,
-     "SN II": 0.25,
+     "SN Ia": 0.55,
+     "SN II": 0.2,
      "SN Ibc": 0.15,
      "SLSN": 0.05,
      "TDE": 0.02,
-     "AGN or variable": 0.03,
-     "other": 0.05
+     "AGN or variable": 0.02,
+     "other": 0.01
     },
     "171339190235037717": {
-     "SN Ia": 0.5,
-     "SN II": 0.25,
-     "SN Ibc": 0.15,
-     "SLSN": 0.03,
-     "TDE": 0.01,
-     "AGN or variable": 0.03,
-     "other": 0.03
+     "SN Ia": 0.6,
+     "SN II": 0.2,
+     "SN Ibc": 0.12,
+     "SLSN": 0.04,
+     "TDE": 0.02,
+     "AGN or variable": 0.01,
+     "other": 0.01
     },
     "171339190266495000": {
-     "SN Ia": 0.5,
-     "SN II": 0.25,
-     "SN Ibc": 0.15,
-     "SLSN": 0.03,
-     "TDE": 0.01,
-     "AGN or variable": 0.03,
-     "other": 0.03
+     "SN Ia": 0.6,
+     "SN II": 0.2,
+     "SN Ibc": 0.12,
+     "SLSN": 0.04,
+     "TDE": 0.02,
+     "AGN or variable": 0.01,
+     "other": 0.01
     },
     "171339190770335755": {
-     "SN Ia": 0.4,
-     "SN II": 0.2,
-     "SN Ibc": 0.2,
-     "SLSN": 0.08,
-     "TDE": 0.04,
-     "AGN or variable": 0.03,
-     "other": 0.05
-    },
-    "171343530959568948": {
      "SN Ia": 0.5,
      "SN II": 0.25,
      "SN Ibc": 0.15,
-     "SLSN": 0.03,
-     "TDE": 0.01,
-     "AGN or variable": 0.03,
-     "other": 0.03
+     "SLSN": 0.05,
+     "TDE": 0.03,
+     "AGN or variable": 0.01,
+     "other": 0.01
+    },
+    "171343530959568948": {
+     "SN Ia": 0.45,
+     "SN II": 0.3,
+     "SN Ibc": 0.15,
+     "SLSN": 0.05,
+     "TDE": 0.03,
+     "AGN or variable": 0.01,
+     "other": 0.01
     },
     "171343531616501938": {
      "SN Ia": 0.55,
      "SN II": 0.2,
      "SN Ibc": 0.15,
-     "SLSN": 0.03,
-     "TDE": 0.01,
-     "AGN or variable": 0.03,
-     "other": 0.03
+     "SLSN": 0.05,
+     "TDE": 0.03,
+     "AGN or variable": 0.01,
+     "other": 0.01
     },
     "171141216594821185": {
-     "SN Ia": 0.65,
+     "SN Ia": 0.7,
+     "SN II": 0.15,
+     "SN Ibc": 0.1,
+     "SLSN": 0.02,
+     "TDE": 0.01,
+     "AGN or variable": 0.01,
+     "other": 0.01
+    },
+    "171167604803108889": {
+     "SN Ia": 0.7,
+     "SN II": 0.15,
+     "SN Ibc": 0.1,
+     "SLSN": 0.02,
+     "TDE": 0.01,
+     "AGN or variable": 0.01,
+     "other": 0.01
+    },
+    "171264332352454737": {
+     "SN Ia": 0.75,
+     "SN II": 0.1,
+     "SN Ibc": 0.1,
+     "SLSN": 0.02,
+     "TDE": 0.01,
+     "AGN or variable": 0.01,
+     "other": 0.01
+    },
+    "170028487056818180": {
+     "SN Ia": 0.05,
+     "SN II": 0.05,
+     "SN Ibc": 0.05,
+     "SLSN": 0.01,
+     "TDE": 0.02,
+     "AGN or variable": 0.8,
+     "other": 0.02
+    },
+    "170028490155884637": {
+     "SN Ia": 0.05,
+     "SN II": 0.05,
+     "SN Ibc": 0.05,
+     "SLSN": 0.01,
+     "TDE": 0.02,
+     "AGN or variable": 0.8,
+     "other": 0.02
+    },
+    "170028500546224179": {
+     "SN Ia": 0.05,
+     "SN II": 0.05,
+     "SN Ibc": 0.05,
+     "SLSN": 0.01,
+     "TDE": 0.02,
+     "AGN or variable": 0.8,
+     "other": 0.02
+    },
+    "171339189293416518": {
+     "SN Ia": 0.4,
      "SN II": 0.2,
+     "SN Ibc": 0.15,
+     "SLSN": 0.15,
+     "TDE": 0.05,
+     "AGN or variable": 0.03,
+     "other": 0.02
+    },
+    "171343532062146581": {
+     "SN Ia": 0.55,
+     "SN II": 0.2,
+     "SN Ibc": 0.15,
+     "SLSN": 0.05,
+     "TDE": 0.03,
+     "AGN or variable": 0.01,
+     "other": 0.01
+    },
+    "171343537518412079": {
+     "SN Ia": 0.5,
+     "SN II": 0.25,
+     "SN Ibc": 0.15,
+     "SLSN": 0.05,
+     "TDE": 0.03,
+     "AGN or variable": 0.01,
+     "other": 0.01
+    },
+    "171343538071011355": {
+     "SN Ia": 0.5,
+     "SN II": 0.25,
+     "SN Ibc": 0.15,
+     "SLSN": 0.05,
+     "TDE": 0.03,
+     "AGN or variable": 0.01,
+     "other": 0.01
+    },
+    "171343538370379822": {
+     "SN Ia": 0.5,
+     "SN II": 0.25,
+     "SN Ibc": 0.15,
+     "SLSN": 0.05,
+     "TDE": 0.03,
+     "AGN or variable": 0.01,
+     "other": 0.01
+    },
+    "171343538379292707": {
+     "SN Ia": 0.5,
+     "SN II": 0.25,
+     "SN Ibc": 0.15,
+     "SLSN": 0.05,
+     "TDE": 0.03,
+     "AGN or variable": 0.01,
+     "other": 0.01
+    },
+    "171343538472616037": {
+     "SN Ia": 0.5,
+     "SN II": 0.25,
+     "SN Ibc": 0.15,
+     "SLSN": 0.05,
+     "TDE": 0.03,
+     "AGN or variable": 0.01,
+     "other": 0.01
+    },
+    "171343538496733321": {
+     "SN Ia": 0.5,
+     "SN II": 0.25,
+     "SN Ibc": 0.15,
+     "SLSN": 0.05,
+     "TDE": 0.03,
+     "AGN or variable": 0.01,
+     "other": 0.01
+    },
+    "171343538531336241": {
+     "SN Ia": 0.5,
+     "SN II": 0.25,
+     "SN Ibc": 0.15,
+     "SLSN": 0.05,
+     "TDE": 0.03,
+     "AGN or variable": 0.01,
+     "other": 0.01
+    },
+    "171343538818121788": {
+     "SN Ia": 0.5,
+     "SN II": 0.25,
+     "SN Ibc": 0.15,
+     "SLSN": 0.05,
+     "TDE": 0.03,
+     "AGN or variable": 0.01,
+     "other": 0.01
+    },
+    "171343538877890675": {
+     "SN Ia": 0.5,
+     "SN II": 0.25,
+     "SN Ibc": 0.15,
+     "SLSN": 0.05,
+     "TDE": 0.03,
+     "AGN or variable": 0.01,
+     "other": 0.01
+    },
+    "171343539011059768": {
+     "SN Ia": 0.5,
+     "SN II": 0.25,
+     "SN Ibc": 0.15,
+     "SLSN": 0.05,
+     "TDE": 0.03,
+     "AGN or variable": 0.01,
+     "other": 0.01
+    },
+    "171343539043041426": {
+     "SN Ia": 0.5,
+     "SN II": 0.25,
+     "SN Ibc": 0.15,
+     "SLSN": 0.05,
+     "TDE": 0.03,
+     "AGN or variable": 0.01,
+     "other": 0.01
+    },
+    "171343539069255779": {
+     "SN Ia": 0.5,
+     "SN II": 0.25,
+     "SN Ibc": 0.15,
+     "SLSN": 0.05,
+     "TDE": 0.03,
+     "AGN or variable": 0.01,
+     "other": 0.01
+    },
+    "171343539174113313": {
+     "SN Ia": 0.5,
+     "SN II": 0.25,
+     "SN Ibc": 0.15,
+     "SLSN": 0.05,
+     "TDE": 0.03,
+     "AGN or variable": 0.01,
+     "other": 0.01
+    },
+    "171343539332972600": {
+     "SN Ia": 0.5,
+     "SN II": 0.25,
+     "SN Ibc": 0.15,
+     "SLSN": 0.05,
+     "TDE": 0.03,
+     "AGN or variable": 0.01,
+     "other": 0.01
+    },
+    "171343539393265697": {
+     "SN Ia": 0.5,
+     "SN II": 0.25,
+     "SN Ibc": 0.15,
+     "SLSN": 0.05,
+     "TDE": 0.03,
+     "AGN or variable": 0.01,
+     "other": 0.01
+    },
+    "171343539400605740": {
+     "SN Ia": 0.5,
+     "SN II": 0.25,
+     "SN Ibc": 0.15,
+     "SLSN": 0.05,
+     "TDE": 0.03,
+     "AGN or variable": 0.01,
+     "other": 0.01
+    },
+    "171343539601408098": {
+     "SN Ia": 0.5,
+     "SN II": 0.25,
+     "SN Ibc": 0.15,
+     "SLSN": 0.05,
+     "TDE": 0.03,
+     "AGN or variable": 0.01,
+     "other": 0.01
+    },
+    "171343539671662625": {
+     "SN Ia": 0.5,
+     "SN II": 0.25,
+     "SN Ibc": 0.15,
+     "SLSN": 0.05,
+     "TDE": 0.03,
+     "AGN or variable": 0.01,
+     "other": 0.01
+    },
+    "171343539683196985": {
+     "SN Ia": 0.5,
+     "SN II": 0.25,
+     "SN Ibc": 0.15,
+     "SLSN": 0.05,
+     "TDE": 0.03,
+     "AGN or variable": 0.01,
+     "other": 0.01
+    },
+    "171343539738771525": {
+     "SN Ia": 0.5,
+     "SN II": 0.25,
+     "SN Ibc": 0.15,
+     "SLSN": 0.05,
+     "TDE": 0.03,
+     "AGN or variable": 0.01,
+     "other": 0.01
+    },
+    "171343539751354382": {
+     "SN Ia": 0.5,
+     "SN II": 0.25,
+     "SN Ibc": 0.15,
+     "SLSN": 0.05,
+     "TDE": 0.03,
+     "AGN or variable": 0.01,
+     "other": 0.01
+    },
+    "171343539956351051": {
+     "SN Ia": 0.5,
+     "SN II": 0.25,
+     "SN Ibc": 0.15,
+     "SLSN": 0.05,
+     "TDE": 0.03,
+     "AGN or variable": 0.01,
+     "other": 0.01
+    },
+    "171343542667968527": {
+     "SN Ia": 0.5,
+     "SN II": 0.25,
+     "SN Ibc": 0.15,
+     "SLSN": 0.05,
+     "TDE": 0.03,
+     "AGN or variable": 0.01,
+     "other": 0.01
+    },
+    "171343544706400305": {
+     "SN Ia": 0.5,
+     "SN II": 0.25,
+     "SN Ibc": 0.15,
+     "SLSN": 0.05,
+     "TDE": 0.03,
+     "AGN or variable": 0.01,
+     "other": 0.01
+    },
+    "171343544780324961": {
+     "SN Ia": 0.5,
+     "SN II": 0.25,
+     "SN Ibc": 0.15,
+     "SLSN": 0.05,
+     "TDE": 0.03,
+     "AGN or variable": 0.01,
+     "other": 0.01
+    },
+    "171343545310380121": {
+     "SN Ia": 0.5,
+     "SN II": 0.25,
+     "SN Ibc": 0.15,
+     "SLSN": 0.05,
+     "TDE": 0.03,
+     "AGN or variable": 0.01,
+     "other": 0.01
+    }
+   },
+   "picks": [
+    {
+     "id": "171339189293416518",
+     "reason": "Hostless candidate with rapid brightening behavior, making it a prime target for a young supernova or rare transient."
+    },
+    {
+     "id": "171264332352454737",
+     "reason": "Bright extragalactic candidate with a very fast fading/brightening rate and high significance."
+    },
+    {
+     "id": "171343539601408098",
+     "reason": "Very young extragalactic transient with a bright peak magnitude and recent discovery."
+    },
+    {
+     "id": "171343539751354382",
+     "reason": "Brightest among the newly discovered extragalactic candidates with a short baseline."
+    },
+    {
+     "id": "171339190770335755",
+     "reason": "Young extragalactic candidate exhibiting a fast photometric rate."
+    }
+   ],
+   "beliefs_joint": {
+    "171339189277687885": {
+     "SN Ia": 0.55,
+     "SN II": 0.25,
+     "SN Ibc": 0.1,
+     "SLSN": 0.03,
+     "TDE": 0.02,
+     "AGN or variable": 0.03,
+     "other": 0.02
+    },
+    "171339190235037717": {
+     "SN Ia": 0.6,
+     "SN II": 0.25,
      "SN Ibc": 0.08,
+     "SLSN": 0.02,
+     "TDE": 0.01,
+     "AGN or variable": 0.02,
+     "other": 0.02
+    },
+    "171339190266495000": {
+     "SN Ia": 0.6,
+     "SN II": 0.25,
+     "SN Ibc": 0.08,
+     "SLSN": 0.02,
+     "TDE": 0.01,
+     "AGN or variable": 0.02,
+     "other": 0.02
+    },
+    "171339190770335755": {
+     "SN Ia": 0.5,
+     "SN II": 0.2,
+     "SN Ibc": 0.15,
+     "SLSN": 0.08,
+     "TDE": 0.03,
+     "AGN or variable": 0.02,
+     "other": 0.02
+    },
+    "171343530959568948": {
+     "SN Ia": 0.55,
+     "SN II": 0.25,
+     "SN Ibc": 0.1,
+     "SLSN": 0.03,
+     "TDE": 0.02,
+     "AGN or variable": 0.03,
+     "other": 0.02
+    },
+    "171343531616501938": {
+     "SN Ia": 0.5,
+     "SN II": 0.3,
+     "SN Ibc": 0.1,
+     "SLSN": 0.04,
+     "TDE": 0.02,
+     "AGN or variable": 0.02,
+     "other": 0.02
+    },
+    "171141216594821185": {
+     "SN Ia": 0.7,
+     "SN II": 0.2,
+     "SN Ibc": 0.05,
      "SLSN": 0.01,
      "TDE": 0.01,
-     "AGN or variable": 0.03,
+     "AGN or variable": 0.01,
      "other": 0.02
     },
     "171167604803108889": {
-     "SN Ia": 0.6,
-     "SN II": 0.22,
-     "SN Ibc": 0.1,
+     "SN Ia": 0.7,
+     "SN II": 0.2,
+     "SN Ibc": 0.05,
      "SLSN": 0.01,
      "TDE": 0.01,
-     "AGN or variable": 0.04,
+     "AGN or variable": 0.01,
      "other": 0.02
     },
     "171264332352454737": {
-     "SN Ia": 0.4,
-     "SN II": 0.2,
+     "SN Ia": 0.45,
+     "SN II": 0.15,
      "SN Ibc": 0.2,
-     "SLSN": 0.08,
+     "SLSN": 0.1,
      "TDE": 0.05,
-     "AGN or variable": 0.02,
-     "other": 0.05
+     "AGN or variable": 0.03,
+     "other": 0.02
     },
     "170028487056818180": {
      "SN Ia": 0.05,
      "SN II": 0.05,
      "SN Ibc": 0.02,
-     "SLSN": 0.01,
-     "TDE": 0.01,
-     "AGN or variable": 0.83,
+     "SLSN": 0.0,
+     "TDE": 0.0,
+     "AGN or variable": 0.85,
      "other": 0.03
     },
     "170028490155884637": {
      "SN Ia": 0.05,
      "SN II": 0.05,
      "SN Ibc": 0.02,
-     "SLSN": 0.01,
-     "TDE": 0.01,
-     "AGN or variable": 0.83,
+     "SLSN": 0.0,
+     "TDE": 0.0,
+     "AGN or variable": 0.85,
      "other": 0.03
     },
     "170028500546224179": {
      "SN Ia": 0.05,
      "SN II": 0.05,
      "SN Ibc": 0.02,
-     "SLSN": 0.01,
-     "TDE": 0.01,
-     "AGN or variable": 0.83,
+     "SLSN": 0.0,
+     "TDE": 0.0,
+     "AGN or variable": 0.85,
      "other": 0.03
     },
     "171339189293416518": {
-     "SN Ia": 0.4,
+     "SN Ia": 0.35,
      "SN II": 0.2,
      "SN Ibc": 0.15,
-     "SLSN": 0.12,
-     "TDE": 0.05,
+     "SLSN": 0.15,
+     "TDE": 0.1,
      "AGN or variable": 0.03,
-     "other": 0.05
+     "other": 0.02
     },
     "171343532062146581": {
-     "SN Ia": 0.5,
+     "SN Ia": 0.55,
      "SN II": 0.25,
-     "SN Ibc": 0.15,
+     "SN Ibc": 0.1,
      "SLSN": 0.03,
-     "TDE": 0.01,
+     "TDE": 0.02,
      "AGN or variable": 0.03,
-     "other": 0.03
+     "other": 0.02
     },
     "171343537518412079": {
-     "SN Ia": 0.5,
+     "SN Ia": 0.6,
      "SN II": 0.25,
-     "SN Ibc": 0.15,
-     "SLSN": 0.03,
+     "SN Ibc": 0.08,
+     "SLSN": 0.02,
      "TDE": 0.01,
-     "AGN or variable": 0.03,
-     "other": 0.03
+     "AGN or variable": 0.02,
+     "other": 0.02
     },
     "171343538071011355": {
-     "SN Ia": 0.5,
+     "SN Ia": 0.6,
      "SN II": 0.25,
-     "SN Ibc": 0.15,
-     "SLSN": 0.03,
+     "SN Ibc": 0.08,
+     "SLSN": 0.02,
      "TDE": 0.01,
-     "AGN or variable": 0.03,
-     "other": 0.03
+     "AGN or variable": 0.02,
+     "other": 0.02
     },
     "171343538370379822": {
-     "SN Ia": 0.5,
+     "SN Ia": 0.6,
      "SN II": 0.25,
-     "SN Ibc": 0.15,
-     "SLSN": 0.03,
+     "SN Ibc": 0.08,
+     "SLSN": 0.02,
      "TDE": 0.01,
-     "AGN or variable": 0.03,
-     "other": 0.03
+     "AGN or variable": 0.02,
+     "other": 0.02
     },
     "171343538379292707": {
-     "SN Ia": 0.5,
+     "SN Ia": 0.6,
      "SN II": 0.25,
-     "SN Ibc": 0.15,
-     "SLSN": 0.03,
+     "SN Ibc": 0.08,
+     "SLSN": 0.02,
      "TDE": 0.01,
-     "AGN or variable": 0.03,
-     "other": 0.03
+     "AGN or variable": 0.02,
+     "other": 0.02
     },
     "171343538472616037": {
-     "SN Ia": 0.5,
+     "SN Ia": 0.6,
      "SN II": 0.25,
-     "SN Ibc": 0.15,
-     "SLSN": 0.03,
+     "SN Ibc": 0.08,
+     "SLSN": 0.02,
      "TDE": 0.01,
-     "AGN or variable": 0.03,
-     "other": 0.03
+     "AGN or variable": 0.02,
+     "other": 0.02
     },
     "171343538496733321": {
-     "SN Ia": 0.5,
+     "SN Ia": 0.6,
      "SN II": 0.25,
-     "SN Ibc": 0.15,
-     "SLSN": 0.03,
+     "SN Ibc": 0.08,
+     "SLSN": 0.02,
      "TDE": 0.01,
-     "AGN or variable": 0.03,
-     "other": 0.03
+     "AGN or variable": 0.02,
+     "other": 0.02
     },
     "171343538531336241": {
-     "SN Ia": 0.5,
+     "SN Ia": 0.6,
      "SN II": 0.25,
-     "SN Ibc": 0.15,
-     "SLSN": 0.03,
+     "SN Ibc": 0.08,
+     "SLSN": 0.02,
      "TDE": 0.01,
-     "AGN or variable": 0.03,
-     "other": 0.03
+     "AGN or variable": 0.02,
+     "other": 0.02
     },
     "171343538818121788": {
-     "SN Ia": 0.5,
+     "SN Ia": 0.6,
      "SN II": 0.25,
-     "SN Ibc": 0.15,
-     "SLSN": 0.03,
+     "SN Ibc": 0.08,
+     "SLSN": 0.02,
      "TDE": 0.01,
-     "AGN or variable": 0.03,
-     "other": 0.03
+     "AGN or variable": 0.02,
+     "other": 0.02
     },
     "171343538877890675": {
-     "SN Ia": 0.5,
+     "SN Ia": 0.6,
      "SN II": 0.25,
-     "SN Ibc": 0.15,
-     "SLSN": 0.03,
+     "SN Ibc": 0.08,
+     "SLSN": 0.02,
      "TDE": 0.01,
-     "AGN or variable": 0.03,
-     "other": 0.03
+     "AGN or variable": 0.02,
+     "other": 0.02
     },
     "171343539011059768": {
-     "SN Ia": 0.5,
+     "SN Ia": 0.6,
      "SN II": 0.25,
-     "SN Ibc": 0.15,
-     "SLSN": 0.03,
+     "SN Ibc": 0.08,
+     "SLSN": 0.02,
      "TDE": 0.01,
-     "AGN or variable": 0.03,
-     "other": 0.03
+     "AGN or variable": 0.02,
+     "other": 0.02
     },
     "171343539043041426": {
-     "SN Ia": 0.5,
+     "SN Ia": 0.6,
      "SN II": 0.25,
-     "SN Ibc": 0.15,
-     "SLSN": 0.03,
+     "SN Ibc": 0.08,
+     "SLSN": 0.02,
      "TDE": 0.01,
-     "AGN or variable": 0.03,
-     "other": 0.03
+     "AGN or variable": 0.02,
+     "other": 0.02
     },
     "171343539069255779": {
-     "SN Ia": 0.5,
+     "SN Ia": 0.6,
      "SN II": 0.25,
-     "SN Ibc": 0.15,
-     "SLSN": 0.03,
+     "SN Ibc": 0.08,
+     "SLSN": 0.02,
      "TDE": 0.01,
-     "AGN or variable": 0.03,
-     "other": 0.03
+     "AGN or variable": 0.02,
+     "other": 0.02
     },
     "171343539174113313": {
-     "SN Ia": 0.5,
+     "SN Ia": 0.6,
      "SN II": 0.25,
-     "SN Ibc": 0.15,
-     "SLSN": 0.03,
+     "SN Ibc": 0.08,
+     "SLSN": 0.02,
      "TDE": 0.01,
-     "AGN or variable": 0.03,
-     "other": 0.03
+     "AGN or variable": 0.02,
+     "other": 0.02
     },
     "171343539332972600": {
-     "SN Ia": 0.5,
+     "SN Ia": 0.6,
      "SN II": 0.25,
-     "SN Ibc": 0.15,
-     "SLSN": 0.03,
+     "SN Ibc": 0.08,
+     "SLSN": 0.02,
      "TDE": 0.01,
-     "AGN or variable": 0.03,
-     "other": 0.03
+     "AGN or variable": 0.02,
+     "other": 0.02
     },
     "171343539393265697": {
-     "SN Ia": 0.5,
+     "SN Ia": 0.6,
      "SN II": 0.25,
-     "SN Ibc": 0.15,
-     "SLSN": 0.03,
+     "SN Ibc": 0.08,
+     "SLSN": 0.02,
      "TDE": 0.01,
-     "AGN or variable": 0.03,
-     "other": 0.03
+     "AGN or variable": 0.02,
+     "other": 0.02
     },
     "171343539400605740": {
-     "SN Ia": 0.5,
+     "SN Ia": 0.6,
      "SN II": 0.25,
-     "SN Ibc": 0.15,
-     "SLSN": 0.03,
+     "SN Ibc": 0.08,
+     "SLSN": 0.02,
      "TDE": 0.01,
-     "AGN or variable": 0.03,
-     "other": 0.03
+     "AGN or variable": 0.02,
+     "other": 0.02
     },
     "171343539601408098": {
      "SN Ia": 0.5,
      "SN II": 0.25,
-     "SN Ibc": 0.15,
-     "SLSN": 0.03,
-     "TDE": 0.01,
-     "AGN or variable": 0.03,
-     "other": 0.03
+     "SN Ibc": 0.12,
+     "SLSN": 0.06,
+     "TDE": 0.03,
+     "AGN or variable": 0.02,
+     "other": 0.02
     },
     "171343539671662625": {
-     "SN Ia": 0.5,
+     "SN Ia": 0.55,
      "SN II": 0.25,
-     "SN Ibc": 0.15,
-     "SLSN": 0.03,
-     "TDE": 0.01,
-     "AGN or variable": 0.03,
-     "other": 0.03
+     "SN Ibc": 0.1,
+     "SLSN": 0.04,
+     "TDE": 0.02,
+     "AGN or variable": 0.02,
+     "other": 0.02
     },
     "171343539683196985": {
-     "SN Ia": 0.5,
+     "SN Ia": 0.6,
      "SN II": 0.25,
-     "SN Ibc": 0.15,
-     "SLSN": 0.03,
+     "SN Ibc": 0.08,
+     "SLSN": 0.02,
      "TDE": 0.01,
-     "AGN or variable": 0.03,
-     "other": 0.03
+     "AGN or variable": 0.02,
+     "other": 0.02
     },
     "171343539738771525": {
-     "SN Ia": 0.5,
+     "SN Ia": 0.6,
      "SN II": 0.25,
-     "SN Ibc": 0.15,
-     "SLSN": 0.03,
+     "SN Ibc": 0.08,
+     "SLSN": 0.02,
      "TDE": 0.01,
-     "AGN or variable": 0.03,
-     "other": 0.03
+     "AGN or variable": 0.02,
+     "other": 0.02
     },
     "171343539751354382": {
      "SN Ia": 0.5,
      "SN II": 0.25,
-     "SN Ibc": 0.15,
-     "SLSN": 0.03,
-     "TDE": 0.01,
+     "SN Ibc": 0.12,
+     "SLSN": 0.05,
+     "TDE": 0.03,
      "AGN or variable": 0.03,
-     "other": 0.03
+     "other": 0.02
     },
     "171343539956351051": {
-     "SN Ia": 0.5,
+     "SN Ia": 0.6,
      "SN II": 0.25,
-     "SN Ibc": 0.15,
-     "SLSN": 0.03,
+     "SN Ibc": 0.08,
+     "SLSN": 0.02,
      "TDE": 0.01,
-     "AGN or variable": 0.03,
-     "other": 0.03
+     "AGN or variable": 0.02,
+     "other": 0.02
     },
     "171343542667968527": {
-     "SN Ia": 0.5,
+     "SN Ia": 0.6,
      "SN II": 0.25,
-     "SN Ibc": 0.15,
-     "SLSN": 0.03,
+     "SN Ibc": 0.08,
+     "SLSN": 0.02,
      "TDE": 0.01,
-     "AGN or variable": 0.03,
-     "other": 0.03
+     "AGN or variable": 0.02,
+     "other": 0.02
     },
     "171343544706400305": {
-     "SN Ia": 0.5,
+     "SN Ia": 0.6,
      "SN II": 0.25,
-     "SN Ibc": 0.15,
-     "SLSN": 0.03,
+     "SN Ibc": 0.08,
+     "SLSN": 0.02,
      "TDE": 0.01,
-     "AGN or variable": 0.03,
-     "other": 0.03
+     "AGN or variable": 0.02,
+     "other": 0.02
     },
     "171343544780324961": {
-     "SN Ia": 0.5,
+     "SN Ia": 0.6,
      "SN II": 0.25,
-     "SN Ibc": 0.15,
-     "SLSN": 0.03,
+     "SN Ibc": 0.08,
+     "SLSN": 0.02,
      "TDE": 0.01,
-     "AGN or variable": 0.03,
-     "other": 0.03
+     "AGN or variable": 0.02,
+     "other": 0.02
     },
     "171343545310380121": {
-     "SN Ia": 0.5,
+     "SN Ia": 0.6,
      "SN II": 0.25,
-     "SN Ibc": 0.15,
-     "SLSN": 0.03,
+     "SN Ibc": 0.08,
+     "SLSN": 0.02,
      "TDE": 0.01,
-     "AGN or variable": 0.03,
-     "other": 0.03
+     "AGN or variable": 0.02,
+     "other": 0.02
     }
-   },
-   "errors": [
-    "beliefs call: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
-   ]
+   }
   }
  }
 }

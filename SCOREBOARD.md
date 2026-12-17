@@ -1,11 +1,11 @@
 # Scoreboard
 
-Updated 2026-12-17 13:22 UTC. 1 nights logged; 0 candidates now have a TNS class.
+Updated 2026-12-17 18:31 UTC. 1 nights logged; 0 candidates now have a TNS class.
 
 | Policy | Nights | Picks | Picks brighter than 20 mag | Picks later classified | Rare classes found |
 | --- | --- | --- | --- | --- | --- |
 | brightest | 1 | 5 | 5 | 0 | 0 |
-| llm | 1 | 5 | 2 | 0 | 0 |
+| llm | 1 | 5 | 1 | 0 | 0 |
 | random | 1 | 5 | 0 | 0 | 0 |
 | rising | 1 | 5 | 0 | 0 | 0 |
 
@@ -17,7 +17,7 @@ Belief variety: share of distinct probability vectors (1.00 = every object judge
 
 | Beliefs | Variety, picked | Variety, skipped | Brier, picked (on-path) | Brier, skipped (off-path) |
 | --- | --- | --- | --- | --- |
-| beliefs | not enough data yet | not enough data yet | not enough data yet | not enough data yet |
-| beliefs_joint | 1.00 (n=1) | 0.11 (n=1) | not enough data yet | not enough data yet |
+| beliefs | 0.60 (n=1) | 0.20 (n=1) | not enough data yet | not enough data yet |
+| beliefs_joint | 1.00 (n=1) | 0.17 (n=1) | not enough data yet | not enough data yet |
 
 Brier score: lower is better; computed only for objects that TNS has since classified.
