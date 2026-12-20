@@ -1,0 +1,371 @@
+{
+ "night": "2026-12-20",
+ "generated_utc": "2026-12-20T17:50:26+00:00",
+ "window": [
+  "2026-12-18",
+  "2026-12-20"
+ ],
+ "n_candidates": 9,
+ "n_brighter_than_20": 0,
+ "tag_counts": {
+  "extragalactic_new_candidate": 0,
+  "extragalactic_lt20mag_candidate": 0,
+  "most_likely_sn": 0,
+  "early_snia_candidate": 9,
+  "sn_near_galaxy_candidate": 0,
+  "hostless_candidate": 0
+ },
+ "errors": [
+  "extragalactic_new_candidate: Fink tags failed: HTTPSConnectionPool(host='api.lsst.fink-portal.org', port=443): Read timed out. (read timeout=60)",
+  "extragalactic_lt20mag_candidate: Fink tags failed: HTTPSConnectionPool(host='api.lsst.fink-portal.org', port=443): Read timed out. (read timeout=60)",
+  "most_likely_sn: Fink tags failed: HTTP 502: <html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>nginx/1.20.1</center>\r\n</body>\r\n</html>\r\n"
+ ],
+ "candidates": [
+  {
+   "id": "170032903086931975",
+   "fink_tags": [
+    "early_snia_candidate"
+   ],
+   "n_points": 171,
+   "n_detections": 171,
+   "bands": "giruz",
+   "ra": 150.5911228562,
+   "dec": 3.3135186017,
+   "days_since_first": 303.6,
+   "days_since_last": 1.4,
+   "peak_mag": 22.41,
+   "latest_mag": 23.18,
+   "latest_band": "i",
+   "mag_per_day": -0.03,
+   "rate_band": "i"
+  },
+  {
+   "id": "171281956726112273",
+   "fink_tags": [
+    "early_snia_candidate"
+   ],
+   "n_points": 9,
+   "n_detections": 9,
+   "bands": "girz",
+   "ra": 59.9291263794,
+   "dec": -49.3697776243,
+   "days_since_first": 19.6,
+   "days_since_last": 2.6,
+   "peak_mag": 22.33,
+   "latest_mag": 22.33,
+   "latest_band": "z",
+   "mag_per_day": -0.08,
+   "rate_band": "r"
+  },
+  {
+   "id": "171303939594518651",
+   "fink_tags": [
+    "early_snia_candidate"
+   ],
+   "n_points": 9,
+   "n_detections": 9,
+   "bands": "girz",
+   "ra": 58.6248583456,
+   "dec": -48.1481083316,
+   "days_since_first": 14.6,
+   "days_since_last": 1.5,
+   "peak_mag": 21.67,
+   "latest_mag": 21.67,
+   "latest_band": "i",
+   "mag_per_day": -0.089,
+   "rate_band": "z"
+  },
+  {
+   "id": "171303939599761520",
+   "fink_tags": [
+    "early_snia_candidate"
+   ],
+   "n_points": 10,
+   "n_detections": 10,
+   "bands": "girz",
+   "ra": 58.2884346609,
+   "dec": -48.9241675729,
+   "days_since_first": 14.6,
+   "days_since_last": 1.6,
+   "peak_mag": 22.61,
+   "latest_mag": 22.65,
+   "latest_band": "z",
+   "mag_per_day": -0.155,
+   "rate_band": "r"
+  },
+  {
+   "id": "171303965861347398",
+   "fink_tags": [
+    "early_snia_candidate"
+   ],
+   "n_points": 231,
+   "n_detections": 231,
+   "bands": "giruyz",
+   "ra": 150.1552925341,
+   "dec": 3.1476301313,
+   "days_since_first": 14.5,
+   "days_since_last": 1.4,
+   "peak_mag": 21.02,
+   "latest_mag": 21.16,
+   "latest_band": "i",
+   "mag_per_day": -0.055,
+   "rate_band": "i"
+  },
+  {
+   "id": "171303965927931987",
+   "fink_tags": [
+    "early_snia_candidate"
+   ],
+   "n_points": 300,
+   "n_detections": 300,
+   "bands": "giruyz",
+   "ra": 151.6444010513,
+   "dec": 1.5337785805,
+   "days_since_first": 14.5,
+   "days_since_last": 1.4,
+   "peak_mag": 20.44,
+   "latest_mag": 20.61,
+   "latest_band": "i",
+   "mag_per_day": -0.057,
+   "rate_band": "i"
+  },
+  {
+   "id": "171303970888745122",
+   "fink_tags": [
+    "early_snia_candidate"
+   ],
+   "n_points": 306,
+   "n_detections": 306,
+   "bands": "girz",
+   "ra": 151.4331380675,
+   "dec": 1.7751435921,
+   "days_since_first": 12.5,
+   "days_since_last": 1.4,
+   "peak_mag": 21.81,
+   "latest_mag": 22.0,
+   "latest_band": "i",
+   "mag_per_day": -0.109,
+   "rate_band": "i"
+  },
+  {
+   "id": "171343547187331169",
+   "fink_tags": [
+    "early_snia_candidate"
+   ],
+   "n_points": 95,
+   "n_detections": 95,
+   "bands": "girz",
+   "ra": 149.2220355649,
+   "dec": 3.5176053067,
+   "days_since_first": 5.5,
+   "days_since_last": 1.4,
+   "peak_mag": 22.28,
+   "latest_mag": 22.92,
+   "latest_band": "i"
+  },
+  {
+   "id": "313967752300199971",
+   "fink_tags": [
+    "early_snia_candidate"
+   ],
+   "n_points": 12,
+   "n_detections": 12,
+   "bands": "irz",
+   "ra": 53.162054424,
+   "dec": -27.9500375963,
+   "days_since_first": 344.7,
+   "days_since_last": 2.5,
+   "peak_mag": 21.91,
+   "latest_mag": 22.07,
+   "latest_band": "r",
+   "mag_per_day": -0.005,
+   "rate_band": "r"
+  }
+ ],
+ "policies": {
+  "random": {
+   "picks": [
+    {
+     "id": "313967752300199971",
+     "reason": "random"
+    },
+    {
+     "id": "171281956726112273",
+     "reason": "random"
+    },
+    {
+     "id": "171303965927931987",
+     "reason": "random"
+    },
+    {
+     "id": "171303965861347398",
+     "reason": "random"
+    },
+    {
+     "id": "170032903086931975",
+     "reason": "random"
+    }
+   ]
+  },
+  "brightest": {
+   "picks": [
+    {
+     "id": "171303965927931987",
+     "reason": "latest mag 20.61"
+    },
+    {
+     "id": "171303965861347398",
+     "reason": "latest mag 21.16"
+    },
+    {
+     "id": "171303939594518651",
+     "reason": "latest mag 21.67"
+    },
+    {
+     "id": "171303970888745122",
+     "reason": "latest mag 22.0"
+    },
+    {
+     "id": "313967752300199971",
+     "reason": "latest mag 22.07"
+    }
+   ]
+  },
+  "rising": {
+   "picks": [
+    {
+     "id": "171303939599761520",
+     "reason": "-0.155 mag/day"
+    },
+    {
+     "id": "171303970888745122",
+     "reason": "-0.109 mag/day"
+    },
+    {
+     "id": "171303939594518651",
+     "reason": "-0.089 mag/day"
+    },
+    {
+     "id": "171303965927931987",
+     "reason": "-0.057 mag/day"
+    },
+    {
+     "id": "171303965861347398",
+     "reason": "-0.055 mag/day"
+    }
+   ]
+  },
+  "llm": {
+   "model": "gemini-3.5-flash-lite",
+   "belief_calls": 2,
+   "picks": [
+    {
+     "id": "171303965927931987",
+     "reason": "Brightest early supernova candidate with high cadence and good rise rate."
+    },
+    {
+     "id": "171303965861347398",
+     "reason": "Bright early supernova candidate currently near peak with well-sampled lightcurve."
+    },
+    {
+     "id": "171303970888745122",
+     "reason": "Very rapid brightening rate and young detection history make it a high-priority young SN Ia candidate."
+    },
+    {
+     "id": "171303939599761520",
+     "reason": "Strong brightening rate of -0.155 mag/day indicates a very young rising transient."
+    },
+    {
+     "id": "171281956726112273",
+     "reason": "Early supernova candidate with few points and clear brightening behavior."
+    }
+   ],
+   "beliefs_joint": {
+    "170032903086931975": {
+     "SN Ia": 0.1,
+     "SN II": 0.1,
+     "SN Ibc": 0.05,
+     "SLSN": 0.05,
+     "TDE": 0.05,
+     "AGN or variable": 0.6,
+     "other": 0.05
+    },
+    "171281956726112273": {
+     "SN Ia": 0.7,
+     "SN II": 0.15,
+     "SN Ibc": 0.05,
+     "SLSN": 0.02,
+     "TDE": 0.03,
+     "AGN or variable": 0.02,
+     "other": 0.03
+    },
+    "171303939594518651": {
+     "SN Ia": 0.7,
+     "SN II": 0.15,
+     "SN Ibc": 0.05,
+     "SLSN": 0.02,
+     "TDE": 0.03,
+     "AGN or variable": 0.02,
+     "other": 0.03
+    },
+    "171303939599761520": {
+     "SN Ia": 0.75,
+     "SN II": 0.1,
+     "SN Ibc": 0.05,
+     "SLSN": 0.03,
+     "TDE": 0.02,
+     "AGN or variable": 0.02,
+     "other": 0.03
+    },
+    "171303965861347398": {
+     "SN Ia": 0.8,
+     "SN II": 0.1,
+     "SN Ibc": 0.05,
+     "SLSN": 0.01,
+     "TDE": 0.01,
+     "AGN or variable": 0.01,
+     "other": 0.02
+    },
+    "171303965927931987": {
+     "SN Ia": 0.8,
+     "SN II": 0.1,
+     "SN Ibc": 0.05,
+     "SLSN": 0.01,
+     "TDE": 0.01,
+     "AGN or variable": 0.01,
+     "other": 0.02
+    },
+    "171303970888745122": {
+     "SN Ia": 0.8,
+     "SN II": 0.1,
+     "SN Ibc": 0.05,
+     "SLSN": 0.01,
+     "TDE": 0.01,
+     "AGN or variable": 0.01,
+     "other": 0.02
+    },
+    "171343547187331169": {
+     "SN Ia": 0.6,
+     "SN II": 0.2,
+     "SN Ibc": 0.05,
+     "SLSN": 0.05,
+     "TDE": 0.02,
+     "AGN or variable": 0.05,
+     "other": 0.03
+    },
+    "313967752300199971": {
+     "SN Ia": 0.1,
+     "SN II": 0.1,
+     "SN Ibc": 0.05,
+     "SLSN": 0.05,
+     "TDE": 0.05,
+     "AGN or variable": 0.6,
+     "other": 0.05
+    }
+   },
+   "errors": [
+    "beliefs call: 'list' object has no attribute 'get'"
+   ]
+  }
+ }
+}
