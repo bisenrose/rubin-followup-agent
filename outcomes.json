@@ -1,426 +1,468 @@
 {
+ "170019716560584805": {
+  "checked_utc": "2026-12-22T19:59:48+00:00",
+  "class": null,
+  "name": null,
+  "redshift": null,
+  "type": null
+ },
  "170028485863538777": {
-  "checked_utc": "2026-12-21T21:46:12+00:00",
+  "checked_utc": "2026-12-22T19:59:02+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "170028487056818180": {
-  "checked_utc": "2026-12-21T21:44:09+00:00",
+  "checked_utc": "2026-12-22T19:57:12+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "170028490155884637": {
-  "checked_utc": "2026-12-21T21:44:10+00:00",
+  "checked_utc": "2026-12-22T19:57:13+00:00",
+  "class": null,
+  "name": null,
+  "redshift": null,
+  "type": null
+ },
+ "170028500539932987": {
+  "checked_utc": "2026-12-22T19:59:39+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "170028500542029836": {
-  "checked_utc": "2026-12-21T21:45:19+00:00",
+  "checked_utc": "2026-12-22T19:58:21+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "170028500546224179": {
-  "checked_utc": "2026-12-21T21:46:13+00:00",
+  "checked_utc": "2026-12-22T19:59:40+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "170028500588167170": {
-  "checked_utc": "2026-12-21T21:46:14+00:00",
+  "checked_utc": "2026-12-22T19:59:41+00:00",
+  "class": null,
+  "name": null,
+  "redshift": null,
+  "type": null
+ },
+ "170028500617003067": {
+  "checked_utc": "2026-12-22T19:59:42+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "170028500624343096": {
-  "checked_utc": "2026-12-21T21:45:18+00:00",
+  "checked_utc": "2026-12-22T19:58:20+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "170028510472044640": {
-  "checked_utc": "2026-12-21T21:44:46+00:00",
+  "checked_utc": "2026-12-22T19:57:49+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "170028510474666056": {
-  "checked_utc": "2026-12-21T21:46:15+00:00",
+  "checked_utc": "2026-12-22T19:59:05+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "170028510526046259": {
-  "checked_utc": "2026-12-21T21:45:22+00:00",
+  "checked_utc": "2026-12-22T19:58:23+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "170028510536007751": {
-  "checked_utc": "2026-12-21T21:45:23+00:00",
+  "checked_utc": "2026-12-22T19:58:24+00:00",
+  "class": null,
+  "name": null,
+  "redshift": null,
+  "type": null
+ },
+ "170028511042469895": {
+  "checked_utc": "2026-12-22T19:59:38+00:00",
+  "class": null,
+  "name": null,
+  "redshift": null,
+  "type": null
+ },
+ "170028511888146495": {
+  "checked_utc": "2026-12-22T19:59:39+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "170028512375734309": {
-  "checked_utc": "2026-12-21T21:46:16+00:00",
+  "checked_utc": "2026-12-22T19:59:06+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "170028512490553459": {
-  "checked_utc": "2026-12-21T21:46:17+00:00",
+  "checked_utc": "2026-12-22T19:59:06+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "170032903086931975": {
-  "checked_utc": "2026-12-21T21:46:24+00:00",
+  "checked_utc": "2026-12-22T19:59:12+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "171141216594821185": {
-  "checked_utc": "2026-12-21T21:44:07+00:00",
+  "checked_utc": "2026-12-22T19:57:10+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "171167604803108889": {
-  "checked_utc": "2026-12-21T21:44:08+00:00",
+  "checked_utc": "2026-12-22T19:57:11+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "171180824470749806": {
-  "checked_utc": "2026-12-21T21:44:54+00:00",
+  "checked_utc": "2026-12-22T19:57:55+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "171264332352454737": {
-  "checked_utc": "2026-12-21T21:44:09+00:00",
+  "checked_utc": "2026-12-22T19:57:11+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "171268734355243022": {
-  "checked_utc": "2026-12-21T21:44:55+00:00",
+  "checked_utc": "2026-12-22T19:59:49+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "171281928964014090": {
-  "checked_utc": "2026-12-21T21:44:55+00:00",
+  "checked_utc": "2026-12-22T19:57:57+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "171281956726112273": {
-  "checked_utc": "2026-12-21T21:45:57+00:00",
+  "checked_utc": "2026-12-22T19:58:51+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "171303939594518651": {
-  "checked_utc": "2026-12-21T21:46:25+00:00",
+  "checked_utc": "2026-12-22T19:59:13+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "171303939599761520": {
-  "checked_utc": "2026-12-21T21:46:26+00:00",
+  "checked_utc": "2026-12-22T19:59:14+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "171303965861347398": {
-  "checked_utc": "2026-12-21T21:46:18+00:00",
+  "checked_utc": "2026-12-22T19:59:43+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "171303965927931987": {
-  "checked_utc": "2026-12-21T21:46:19+00:00",
+  "checked_utc": "2026-12-22T19:59:08+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "171303970888745122": {
-  "checked_utc": "2026-12-21T21:46:20+00:00",
+  "checked_utc": "2026-12-22T19:59:44+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "171308318395990105": {
-  "checked_utc": "2026-12-21T21:44:44+00:00",
+  "checked_utc": "2026-12-22T19:57:46+00:00",
+  "class": null,
+  "name": null,
+  "redshift": null,
+  "type": null
+ },
+ "171308319508004916": {
+  "checked_utc": "2026-12-22T19:59:45+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "171339189277687885": {
-  "checked_utc": "2026-12-21T21:44:01+00:00",
+  "checked_utc": "2026-12-22T19:57:04+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "171339189293416518": {
-  "checked_utc": "2026-12-21T21:44:58+00:00",
+  "checked_utc": "2026-12-22T19:58:00+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "171339190235037717": {
-  "checked_utc": "2026-12-21T21:46:06+00:00",
+  "checked_utc": "2026-12-22T19:58:58+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "171339190266495000": {
-  "checked_utc": "2026-12-21T21:46:08+00:00",
+  "checked_utc": "2026-12-22T19:58:59+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "171339190770335755": {
-  "checked_utc": "2026-12-21T21:46:09+00:00",
+  "checked_utc": "2026-12-22T19:59:00+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "171343530959568948": {
-  "checked_utc": "2026-12-21T21:44:05+00:00",
+  "checked_utc": "2026-12-22T19:57:08+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "171343531616501938": {
-  "checked_utc": "2026-12-21T21:46:10+00:00",
+  "checked_utc": "2026-12-22T19:59:01+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "171343532062146581": {
-  "checked_utc": "2026-12-21T21:46:11+00:00",
+  "checked_utc": "2026-12-22T19:59:01+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "171343537518412079": {
-  "checked_utc": "2026-12-21T21:44:14+00:00",
+  "checked_utc": "2026-12-22T19:57:17+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "171343538071011355": {
-  "checked_utc": "2026-12-21T21:44:15+00:00",
+  "checked_utc": "2026-12-22T19:57:18+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "171343538370379822": {
-  "checked_utc": "2026-12-21T21:44:16+00:00",
+  "checked_utc": "2026-12-22T19:57:19+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "171343538379292707": {
-  "checked_utc": "2026-12-21T21:44:16+00:00",
+  "checked_utc": "2026-12-22T19:57:20+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "171343538472616037": {
-  "checked_utc": "2026-12-21T21:44:17+00:00",
+  "checked_utc": "2026-12-22T19:57:21+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "171343538496733321": {
-  "checked_utc": "2026-12-21T21:44:18+00:00",
+  "checked_utc": "2026-12-22T19:57:21+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "171343538531336241": {
-  "checked_utc": "2026-12-21T21:44:19+00:00",
+  "checked_utc": "2026-12-22T19:57:22+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "171343538818121788": {
-  "checked_utc": "2026-12-21T21:44:20+00:00",
+  "checked_utc": "2026-12-22T19:57:23+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "171343538877890675": {
-  "checked_utc": "2026-12-21T21:44:21+00:00",
+  "checked_utc": "2026-12-22T19:57:24+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "171343539011059768": {
-  "checked_utc": "2026-12-21T21:44:22+00:00",
+  "checked_utc": "2026-12-22T19:57:25+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "171343539043041426": {
-  "checked_utc": "2026-12-21T21:44:23+00:00",
+  "checked_utc": "2026-12-22T19:57:26+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "171343539069255779": {
-  "checked_utc": "2026-12-21T21:44:24+00:00",
+  "checked_utc": "2026-12-22T19:57:27+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "171343539174113313": {
-  "checked_utc": "2026-12-21T21:44:24+00:00",
+  "checked_utc": "2026-12-22T19:57:28+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "171343539332972600": {
-  "checked_utc": "2026-12-21T21:44:25+00:00",
+  "checked_utc": "2026-12-22T19:57:28+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "171343539393265697": {
-  "checked_utc": "2026-12-21T21:44:26+00:00",
+  "checked_utc": "2026-12-22T19:57:29+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "171343539400605740": {
-  "checked_utc": "2026-12-21T21:44:27+00:00",
+  "checked_utc": "2026-12-22T19:57:30+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "171343539601408098": {
-  "checked_utc": "2026-12-21T21:44:28+00:00",
+  "checked_utc": "2026-12-22T19:57:31+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "171343539671662625": {
-  "checked_utc": "2026-12-21T21:44:29+00:00",
+  "checked_utc": "2026-12-22T19:57:32+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "171343539683196985": {
-  "checked_utc": "2026-12-21T21:44:30+00:00",
+  "checked_utc": "2026-12-22T19:57:33+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "171343539738771525": {
-  "checked_utc": "2026-12-21T21:44:31+00:00",
+  "checked_utc": "2026-12-22T19:57:34+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "171343539751354382": {
-  "checked_utc": "2026-12-21T21:44:32+00:00",
+  "checked_utc": "2026-12-22T19:57:35+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "171343539956351051": {
-  "checked_utc": "2026-12-21T21:44:33+00:00",
+  "checked_utc": "2026-12-22T19:57:36+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "171343542667968527": {
-  "checked_utc": "2026-12-21T21:44:33+00:00",
+  "checked_utc": "2026-12-22T19:57:36+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "171343544706400305": {
-  "checked_utc": "2026-12-21T21:44:34+00:00",
+  "checked_utc": "2026-12-22T19:57:37+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "171343544780324961": {
-  "checked_utc": "2026-12-21T21:44:35+00:00",
+  "checked_utc": "2026-12-22T19:57:38+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "171343545310380121": {
-  "checked_utc": "2026-12-21T21:44:36+00:00",
+  "checked_utc": "2026-12-22T19:57:39+00:00",
   "class": null,
   "name": null,
   "redshift": null,
@@ -448,7 +490,7 @@
   "type": null
  },
  "171343546779436325": {
-  "checked_utc": "2026-12-21T21:46:21+00:00",
+  "checked_utc": "2026-12-22T19:59:10+00:00",
   "class": null,
   "name": null,
   "redshift": null,
@@ -469,7 +511,7 @@
   "type": null
  },
  "171343547187331169": {
-  "checked_utc": "2026-12-21T21:46:05+00:00",
+  "checked_utc": "2026-12-22T19:59:46+00:00",
   "class": null,
   "name": null,
   "redshift": null,
@@ -679,357 +721,546 @@
   "type": null
  },
  "171352351996117063": {
-  "checked_utc": "2026-12-21T21:45:15+00:00",
+  "checked_utc": "2026-12-22T19:58:16+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "171352351996641302": {
-  "checked_utc": "2026-12-21T21:45:16+00:00",
+  "checked_utc": "2026-12-22T19:58:17+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "171352352006078485": {
-  "checked_utc": "2026-12-21T21:45:17+00:00",
+  "checked_utc": "2026-12-22T19:58:18+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "171352352017612806": {
-  "checked_utc": "2026-12-21T21:45:17+00:00",
+  "checked_utc": "2026-12-22T19:58:19+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "171352352018661426": {
-  "checked_utc": "2026-12-21T21:45:25+00:00",
+  "checked_utc": "2026-12-22T19:58:26+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "171352352020234257": {
-  "checked_utc": "2026-12-21T21:45:26+00:00",
+  "checked_utc": "2026-12-22T19:58:27+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "171352352022331420": {
-  "checked_utc": "2026-12-21T21:45:27+00:00",
+  "checked_utc": "2026-12-22T19:58:28+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "171352352023379969": {
-  "checked_utc": "2026-12-21T21:45:28+00:00",
+  "checked_utc": "2026-12-22T19:58:29+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "171352352041205853": {
-  "checked_utc": "2026-12-21T21:45:29+00:00",
+  "checked_utc": "2026-12-22T19:58:30+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "171352352043303004": {
-  "checked_utc": "2026-12-21T21:45:35+00:00",
+  "checked_utc": "2026-12-22T19:58:32+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "171352352044875874": {
-  "checked_utc": "2026-12-21T21:45:36+00:00",
+  "checked_utc": "2026-12-22T19:58:33+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "171352352047497254": {
-  "checked_utc": "2026-12-21T21:45:36+00:00",
+  "checked_utc": "2026-12-22T19:58:34+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "171352352060080169": {
-  "checked_utc": "2026-12-21T21:45:37+00:00",
+  "checked_utc": "2026-12-22T19:58:35+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "171352352068468788": {
-  "checked_utc": "2026-12-21T21:45:38+00:00",
+  "checked_utc": "2026-12-22T19:58:36+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "171352352071090219": {
-  "checked_utc": "2026-12-21T21:45:39+00:00",
+  "checked_utc": "2026-12-22T19:58:36+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "171352352071090246": {
-  "checked_utc": "2026-12-21T21:45:40+00:00",
+  "checked_utc": "2026-12-22T19:58:37+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "171352352073187425": {
-  "checked_utc": "2026-12-21T21:45:41+00:00",
+  "checked_utc": "2026-12-22T19:58:38+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "171352352087867466": {
-  "checked_utc": "2026-12-21T21:45:42+00:00",
+  "checked_utc": "2026-12-22T19:58:39+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "171352352142917634": {
-  "checked_utc": "2026-12-21T21:45:44+00:00",
+  "checked_utc": "2026-12-22T19:58:40+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "171352352143966262": {
-  "checked_utc": "2026-12-21T21:45:45+00:00",
+  "checked_utc": "2026-12-22T19:58:41+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "171352352148684842": {
-  "checked_utc": "2026-12-21T21:45:46+00:00",
+  "checked_utc": "2026-12-22T19:58:42+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "171352352149209169": {
-  "checked_utc": "2026-12-21T21:45:47+00:00",
+  "checked_utc": "2026-12-22T19:58:43+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "171352352151306258": {
-  "checked_utc": "2026-12-21T21:45:48+00:00",
+  "checked_utc": "2026-12-22T19:58:43+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "171352352161267786": {
-  "checked_utc": "2026-12-21T21:45:49+00:00",
+  "checked_utc": "2026-12-22T19:58:44+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "171352352168607784": {
-  "checked_utc": "2026-12-21T21:45:50+00:00",
+  "checked_utc": "2026-12-22T19:58:45+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "171352352175947805": {
-  "checked_utc": "2026-12-21T21:45:51+00:00",
+  "checked_utc": "2026-12-22T19:58:46+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "171352352188530753": {
-  "checked_utc": "2026-12-21T21:45:53+00:00",
+  "checked_utc": "2026-12-22T19:58:47+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "171352352193249288": {
-  "checked_utc": "2026-12-21T21:45:54+00:00",
+  "checked_utc": "2026-12-22T19:58:48+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "171352352206880830": {
-  "checked_utc": "2026-12-21T21:45:55+00:00",
+  "checked_utc": "2026-12-22T19:58:49+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "171361130947543267": {
-  "checked_utc": "2026-12-21T21:46:22+00:00",
+  "checked_utc": "2026-12-22T19:59:32+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "171361135881093127": {
-  "checked_utc": "2026-12-21T21:46:23+00:00",
+  "checked_utc": "2026-12-22T19:59:12+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "171361146908442736": {
-  "checked_utc": "2026-12-21T21:46:27+00:00",
+  "checked_utc": "2026-12-22T19:59:15+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "171361146911064194": {
-  "checked_utc": "2026-12-21T21:46:28+00:00",
+  "checked_utc": "2026-12-22T19:59:16+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "171361146925219933": {
-  "checked_utc": "2026-12-21T21:46:30+00:00",
+  "checked_utc": "2026-12-22T19:59:17+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "171361146928365636": {
-  "checked_utc": "2026-12-21T21:46:30+00:00",
+  "checked_utc": "2026-12-22T19:59:17+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "171361149718102030": {
-  "checked_utc": "2026-12-21T21:46:31+00:00",
+  "checked_utc": "2026-12-22T19:59:18+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "171361149974478867": {
-  "checked_utc": "2026-12-21T21:46:32+00:00",
+  "checked_utc": "2026-12-22T19:59:19+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "171361150011179060": {
-  "checked_utc": "2026-12-21T21:46:33+00:00",
+  "checked_utc": "2026-12-22T19:59:20+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "171361150062035017": {
-  "checked_utc": "2026-12-21T21:46:34+00:00",
+  "checked_utc": "2026-12-22T19:59:21+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "171361150106599519": {
-  "checked_utc": "2026-12-21T21:46:35+00:00",
+  "checked_utc": "2026-12-22T19:59:22+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "171361150123900951": {
-  "checked_utc": "2026-12-21T21:46:36+00:00",
+  "checked_utc": "2026-12-22T19:59:23+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "171361150124949525": {
-  "checked_utc": "2026-12-21T21:46:37+00:00",
+  "checked_utc": "2026-12-22T19:59:23+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "171361150130192401": {
-  "checked_utc": "2026-12-21T21:46:38+00:00",
+  "checked_utc": "2026-12-22T19:59:24+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "171361150153261188": {
-  "checked_utc": "2026-12-21T21:46:39+00:00",
+  "checked_utc": "2026-12-22T19:59:25+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "171361150173184046": {
-  "checked_utc": "2026-12-21T21:46:40+00:00",
+  "checked_utc": "2026-12-22T19:59:26+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "171361150174756884": {
-  "checked_utc": "2026-12-21T21:46:41+00:00",
+  "checked_utc": "2026-12-22T19:59:27+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "171361150190485603": {
-  "checked_utc": "2026-12-21T21:46:42+00:00",
+  "checked_utc": "2026-12-22T19:59:28+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "171361150240292879": {
-  "checked_utc": "2026-12-21T21:46:43+00:00",
+  "checked_utc": "2026-12-22T19:59:29+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "171361150270701583": {
-  "checked_utc": "2026-12-21T21:46:44+00:00",
+  "checked_utc": "2026-12-22T19:59:30+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "171361150283284510": {
-  "checked_utc": "2026-12-21T21:46:45+00:00",
+  "checked_utc": "2026-12-22T19:59:31+00:00",
+  "class": null,
+  "name": null,
+  "redshift": null,
+  "type": null
+ },
+ "171369886118314009": {
+  "checked_utc": "2026-12-22T19:59:33+00:00",
+  "class": null,
+  "name": null,
+  "redshift": null,
+  "type": null
+ },
+ "171369931030921340": {
+  "checked_utc": "2026-12-22T19:59:34+00:00",
+  "class": null,
+  "name": null,
+  "redshift": null,
+  "type": null
+ },
+ "171369931053989897": {
+  "checked_utc": "2026-12-22T19:59:35+00:00",
+  "class": null,
+  "name": null,
+  "redshift": null,
+  "type": null
+ },
+ "171369931078107195": {
+  "checked_utc": "2026-12-22T19:59:36+00:00",
+  "class": null,
+  "name": null,
+  "redshift": null,
+  "type": null
+ },
+ "171369931161993237": {
+  "checked_utc": "2026-12-22T19:59:37+00:00",
+  "class": null,
+  "name": null,
+  "redshift": null,
+  "type": null
+ },
+ "171369931435147285": {
+  "checked_utc": "2026-12-22T19:59:47+00:00",
+  "class": null,
+  "name": null,
+  "redshift": null,
+  "type": null
+ },
+ "171369931740282921": {
+  "checked_utc": "2026-12-22T19:59:48+00:00",
+  "class": null,
+  "name": null,
+  "redshift": null,
+  "type": null
+ },
+ "171369931885510752": {
+  "checked_utc": "2026-12-22T19:59:50+00:00",
+  "class": null,
+  "name": null,
+  "redshift": null,
+  "type": null
+ },
+ "171369931924832271": {
+  "checked_utc": "2026-12-22T19:59:51+00:00",
+  "class": null,
+  "name": null,
+  "redshift": null,
+  "type": null
+ },
+ "171369931997184079": {
+  "checked_utc": "2026-12-22T19:59:52+00:00",
+  "class": null,
+  "name": null,
+  "redshift": null,
+  "type": null
+ },
+ "171369932010815525": {
+  "checked_utc": "2026-12-22T19:59:53+00:00",
+  "class": null,
+  "name": null,
+  "redshift": null,
+  "type": null
+ },
+ "171369932161286544": {
+  "checked_utc": "2026-12-22T19:59:54+00:00",
+  "class": null,
+  "name": null,
+  "redshift": null,
+  "type": null
+ },
+ "171369932302843969": {
+  "checked_utc": "2026-12-22T19:59:54+00:00",
+  "class": null,
+  "name": null,
+  "redshift": null,
+  "type": null
+ },
+ "171369932957155342": {
+  "checked_utc": "2026-12-22T19:59:55+00:00",
+  "class": null,
+  "name": null,
+  "redshift": null,
+  "type": null
+ },
+ "171369933044187317": {
+  "checked_utc": "2026-12-22T19:59:56+00:00",
+  "class": null,
+  "name": null,
+  "redshift": null,
+  "type": null
+ },
+ "171369933059915856": {
+  "checked_utc": "2026-12-22T19:59:57+00:00",
+  "class": null,
+  "name": null,
+  "redshift": null,
+  "type": null
+ },
+ "171369933082460207": {
+  "checked_utc": "2026-12-22T19:59:58+00:00",
+  "class": null,
+  "name": null,
+  "redshift": null,
+  "type": null
+ },
+ "171369933133316110": {
+  "checked_utc": "2026-12-22T19:59:59+00:00",
+  "class": null,
+  "name": null,
+  "redshift": null,
+  "type": null
+ },
+ "171369933176307801": {
+  "checked_utc": "2026-12-22T20:00:00+00:00",
+  "class": null,
+  "name": null,
+  "redshift": null,
+  "type": null
+ },
+ "171369933203570757": {
+  "checked_utc": "2026-12-22T20:00:01+00:00",
+  "class": null,
+  "name": null,
+  "redshift": null,
+  "type": null
+ },
+ "171369933227688031": {
+  "checked_utc": "2026-12-22T20:00:02+00:00",
+  "class": null,
+  "name": null,
+  "redshift": null,
+  "type": null
+ },
+ "171369933241843790": {
+  "checked_utc": "2026-12-22T20:00:03+00:00",
+  "class": null,
+  "name": null,
+  "redshift": null,
+  "type": null
+ },
+ "171369933255999551": {
+  "checked_utc": "2026-12-22T20:00:03+00:00",
+  "class": null,
+  "name": null,
+  "redshift": null,
+  "type": null
+ },
+ "171369933360332859": {
+  "checked_utc": "2026-12-22T20:00:04+00:00",
+  "class": null,
+  "name": null,
+  "redshift": null,
+  "type": null
+ },
+ "171369933453656117": {
+  "checked_utc": "2026-12-22T20:00:05+00:00",
+  "class": null,
+  "name": null,
+  "redshift": null,
+  "type": null
+ },
+ "171369933473054789": {
+  "checked_utc": "2026-12-22T20:00:06+00:00",
+  "class": null,
+  "name": null,
+  "redshift": null,
+  "type": null
+ },
+ "171369933765607444": {
+  "checked_utc": "2026-12-22T20:00:07+00:00",
   "class": null,
   "name": null,
   "redshift": null,
   "type": null
  },
  "313967752300199971": {
-  "checked_utc": "2026-12-21T21:46:04+00:00",
+  "checked_utc": "2026-12-22T19:58:56+00:00",
   "class": null,
   "name": null,
   "redshift": null,
