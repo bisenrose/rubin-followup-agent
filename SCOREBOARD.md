@@ -1,6 +1,6 @@
 # Scoreboard
 
-Updated 2026-12-24 19:40 UTC. 8 nights logged; 0 candidates now have a TNS class.
+Updated 2026-12-25 19:27 UTC. 9 nights logged; 0 candidates now have a TNS class.
 
 | Policy | Nights | Picks | Picks brighter than 20 mag | Picks later classified | Rare classes found |
 | --- | --- | --- | --- | --- | --- |

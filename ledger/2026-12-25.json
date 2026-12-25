@@ -1,0 +1,21 @@
+{
+ "night": "2026-12-25",
+ "generated_utc": "2026-12-25T19:22:25+00:00",
+ "window": [
+  "2026-12-23",
+  "2026-12-25"
+ ],
+ "n_candidates": 0,
+ "n_brighter_than_20": 0,
+ "tag_counts": {
+  "extragalactic_new_candidate": 0,
+  "extragalactic_lt20mag_candidate": 0,
+  "most_likely_sn": 0,
+  "early_snia_candidate": 0,
+  "sn_near_galaxy_candidate": 0,
+  "hostless_candidate": 0
+ },
+ "errors": [],
+ "candidates": [],
+ "policies": {}
+}
