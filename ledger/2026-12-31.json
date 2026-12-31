@@ -1,0 +1,812 @@
+{
+ "night": "2026-12-31",
+ "generated_utc": "2026-12-31T20:35:45+00:00",
+ "window": [
+  "2026-12-29",
+  "2026-12-31"
+ ],
+ "n_candidates": 40,
+ "n_brighter_than_20": 5,
+ "tag_counts": {
+  "extragalactic_new_candidate": 6,
+  "extragalactic_lt20mag_candidate": 5,
+  "most_likely_sn": 32,
+  "early_snia_candidate": 1,
+  "sn_near_galaxy_candidate": 0,
+  "hostless_candidate": 1
+ },
+ "errors": [
+  "llm: beliefs call: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'API key not valid. Please pass a valid API key.', 'status': 'INVALID_ARGUMENT', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'API_KEY_INVALID', 'domain': 'googleapis.com', 'metadata': {'service': 'generativelanguage.googleapis.com'}}, {'@type': 'type.googleapis.com/google.rpc.LocalizedMessage', 'locale': 'en-US', 'message': 'API key not valid. Please pass a valid API key.'}]}}; picks call: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'API key not valid. Please pass a valid API key.', 'status': 'INVALID_ARGUMENT', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'API_KEY_INVALID', 'domain': 'googleapis.com', 'metadata': {'service': 'generativelanguage.googleapis.com'}}, {'@type': 'type.googleapis.com/google.rpc.LocalizedMessage', 'locale': 'en-US', 'message': 'API key not valid. Please pass a valid API key.'}]}}"
+ ],
+ "candidates": [
+  {
+   "id": "171387501155975184",
+   "fink_tags": [
+    "extragalactic_new_candidate",
+    "most_likely_sn"
+   ],
+   "n_points": 5,
+   "n_detections": 5,
+   "bands": "ir",
+   "ra": 54.0520118978,
+   "dec": -27.6844632576,
+   "days_since_first": 6.7,
+   "days_since_last": 1.7,
+   "peak_mag": 23.4,
+   "latest_mag": 23.42,
+   "latest_band": "r",
+   "mag_per_day": 0.021,
+   "rate_band": "i"
+  },
+  {
+   "id": "171391894755475497",
+   "fink_tags": [
+    "extragalactic_new_candidate",
+    "most_likely_sn"
+   ],
+   "n_points": 7,
+   "n_detections": 7,
+   "bands": "irz",
+   "ra": 53.5399707706,
+   "dec": -27.8801127702,
+   "days_since_first": 5.7,
+   "days_since_last": 1.7,
+   "peak_mag": 23.25,
+   "latest_mag": 23.35,
+   "latest_band": "r",
+   "mag_per_day": -0.129,
+   "rate_band": "r"
+  },
+  {
+   "id": "171405084080996450",
+   "fink_tags": [
+    "extragalactic_new_candidate",
+    "most_likely_sn"
+   ],
+   "n_points": 4,
+   "n_detections": 4,
+   "bands": "irz",
+   "ra": 54.1366699268,
+   "dec": -27.7620545488,
+   "days_since_first": 2.7,
+   "days_since_last": 1.7,
+   "peak_mag": 22.57,
+   "latest_mag": 22.57,
+   "latest_band": "r"
+  },
+  {
+   "id": "171387501073137757",
+   "fink_tags": [
+    "extragalactic_new_candidate"
+   ],
+   "n_points": 5,
+   "n_detections": 5,
+   "bands": "iz",
+   "ra": 51.8970220899,
+   "dec": -29.2016821451,
+   "days_since_first": 6.7,
+   "days_since_last": 1.7,
+   "peak_mag": 23.18,
+   "latest_mag": 23.18,
+   "latest_band": "z",
+   "mag_per_day": 0.103,
+   "rate_band": "i"
+  },
+  {
+   "id": "171391894740795501",
+   "fink_tags": [
+    "extragalactic_new_candidate"
+   ],
+   "n_points": 4,
+   "n_detections": 4,
+   "bands": "ir",
+   "ra": 52.3865810281,
+   "dec": -26.9446087442,
+   "days_since_first": 5.7,
+   "days_since_last": 2.7,
+   "peak_mag": 23.49,
+   "latest_mag": 23.51,
+   "latest_band": "i",
+   "mag_per_day": 0.098,
+   "rate_band": "i"
+  },
+  {
+   "id": "171391894824157233",
+   "fink_tags": [
+    "extragalactic_new_candidate"
+   ],
+   "n_points": 5,
+   "n_detections": 5,
+   "bands": "ir",
+   "ra": 51.8789267514,
+   "dec": -29.0273389194,
+   "days_since_first": 5.7,
+   "days_since_last": 1.7,
+   "peak_mag": 23.47,
+   "latest_mag": 23.69,
+   "latest_band": "r",
+   "mag_per_day": 0.18,
+   "rate_band": "i"
+  },
+  {
+   "id": "171141216594821185",
+   "fink_tags": [
+    "extragalactic_lt20mag_candidate",
+    "most_likely_sn"
+   ],
+   "n_points": 18,
+   "n_detections": 18,
+   "bands": "irz",
+   "ra": 52.5363963199,
+   "dec": -29.822499653,
+   "days_since_first": 62.7,
+   "days_since_last": 1.7,
+   "peak_mag": 18.64,
+   "latest_mag": 19.01,
+   "latest_band": "r",
+   "mag_per_day": -0.013,
+   "rate_band": "i"
+  },
+  {
+   "id": "171185232017883243",
+   "fink_tags": [
+    "extragalactic_lt20mag_candidate"
+   ],
+   "n_points": 15,
+   "n_detections": 15,
+   "bands": "irz",
+   "ra": 53.0102878507,
+   "dec": -27.2718328649,
+   "days_since_first": 52.5,
+   "days_since_last": 1.7,
+   "peak_mag": 19.85,
+   "latest_mag": 19.85,
+   "latest_band": "r",
+   "mag_per_day": -0.019,
+   "rate_band": "r"
+  },
+  {
+   "id": "313774266976305153",
+   "fink_tags": [
+    "extragalactic_lt20mag_candidate"
+   ],
+   "n_points": 24,
+   "n_detections": 24,
+   "bands": "irz",
+   "ra": 53.8480612389,
+   "dec": -28.123236226,
+   "days_since_first": 399.6,
+   "days_since_last": 1.7,
+   "peak_mag": 18.35,
+   "latest_mag": 18.35,
+   "latest_band": "r",
+   "mag_per_day": -0.005,
+   "rate_band": "i"
+  },
+  {
+   "id": "313950161022222451",
+   "fink_tags": [
+    "extragalactic_lt20mag_candidate"
+   ],
+   "n_points": 51,
+   "n_detections": 47,
+   "bands": "irz",
+   "ra": 52.5927765111,
+   "dec": -29.5197753548,
+   "days_since_first": 359.7,
+   "days_since_last": 1.7,
+   "peak_mag": 19.35,
+   "latest_mag": 19.56,
+   "latest_band": "r",
+   "mag_per_day": -0.004,
+   "rate_band": "r"
+  },
+  {
+   "id": "313950161457905784",
+   "fink_tags": [
+    "extragalactic_lt20mag_candidate"
+   ],
+   "n_points": 8,
+   "n_detections": 6,
+   "bands": "irz",
+   "ra": 52.3995860402,
+   "dec": -27.9507888545,
+   "days_since_first": 6.7,
+   "days_since_last": 1.7,
+   "peak_mag": 19.95,
+   "latest_mag": 19.95,
+   "latest_band": "r",
+   "mag_per_day": -0.098,
+   "rate_band": "z"
+  },
+  {
+   "id": "171352332852265094",
+   "fink_tags": [
+    "early_snia_candidate",
+    "most_likely_sn"
+   ],
+   "n_points": 12,
+   "n_detections": 12,
+   "bands": "irz",
+   "ra": 52.2955414987,
+   "dec": -28.1660093083,
+   "days_since_first": 14.7,
+   "days_since_last": 1.7,
+   "peak_mag": 22.13,
+   "latest_mag": 22.13,
+   "latest_band": "r",
+   "mag_per_day": -0.08,
+   "rate_band": "i"
+  },
+  {
+   "id": "171141216561791035",
+   "fink_tags": [
+    "most_likely_sn"
+   ],
+   "n_points": 4,
+   "n_detections": 4,
+   "bands": "ir",
+   "ra": 54.6359007051,
+   "dec": -28.7795942515,
+   "days_since_first": 62.7,
+   "days_since_last": 1.7,
+   "peak_mag": 22.68,
+   "latest_mag": 22.75,
+   "latest_band": "r",
+   "mag_per_day": 0.0,
+   "rate_band": "i"
+  },
+  {
+   "id": "171198427686764696",
+   "fink_tags": [
+    "most_likely_sn"
+   ],
+   "n_points": 11,
+   "n_detections": 11,
+   "bands": "irz",
+   "ra": 53.9029050344,
+   "dec": -27.7173995432,
+   "days_since_first": 49.6,
+   "days_since_last": 1.7,
+   "peak_mag": 22.72,
+   "latest_mag": 22.77,
+   "latest_band": "r",
+   "mag_per_day": -0.007,
+   "rate_band": "r"
+  },
+  {
+   "id": "171198427705638935",
+   "fink_tags": [
+    "most_likely_sn"
+   ],
+   "n_points": 11,
+   "n_detections": 4,
+   "bands": "z",
+   "ra": 54.3800359077,
+   "dec": -27.3805354265,
+   "days_since_first": 23.6,
+   "days_since_last": 1.7,
+   "peak_mag": 21.89,
+   "latest_mag": 22.04,
+   "latest_band": "z",
+   "mag_per_day": -0.003,
+   "rate_band": "z"
+  },
+  {
+   "id": "171198427927412830",
+   "fink_tags": [
+    "most_likely_sn"
+   ],
+   "n_points": 7,
+   "n_detections": 7,
+   "bands": "z",
+   "ra": 53.6796876572,
+   "dec": -27.5328835512,
+   "days_since_first": 49.6,
+   "days_since_last": 1.7,
+   "peak_mag": 21.74,
+   "latest_mag": 22.2,
+   "latest_band": "z",
+   "mag_per_day": 0.01,
+   "rate_band": "z"
+  },
+  {
+   "id": "171198427931607136",
+   "fink_tags": [
+    "most_likely_sn"
+   ],
+   "n_points": 6,
+   "n_detections": 6,
+   "bands": "z",
+   "ra": 52.5781959036,
+   "dec": -28.0926589567,
+   "days_since_first": 49.6,
+   "days_since_last": 1.7,
+   "peak_mag": 21.73,
+   "latest_mag": 22.1,
+   "latest_band": "z",
+   "mag_per_day": 0.007,
+   "rate_band": "z"
+  },
+  {
+   "id": "171339189293416518",
+   "fink_tags": [
+    "hostless_candidate"
+   ],
+   "n_points": 19,
+   "n_detections": 19,
+   "bands": "irz",
+   "ra": 51.9569345358,
+   "dec": -28.8103323201,
+   "days_since_first": 17.5,
+   "days_since_last": 1.7,
+   "peak_mag": 21.13,
+   "latest_mag": 21.33,
+   "latest_band": "r",
+   "mag_per_day": 0.007,
+   "rate_band": "r"
+  },
+  {
+   "id": "171198427975647243",
+   "fink_tags": [
+    "most_likely_sn"
+   ],
+   "n_points": 5,
+   "n_detections": 5,
+   "bands": "z",
+   "ra": 51.9987067867,
+   "dec": -26.7147979459,
+   "days_since_first": 49.6,
+   "days_since_last": 1.7,
+   "peak_mag": 22.0,
+   "latest_mag": 22.29,
+   "latest_band": "z",
+   "mag_per_day": 0.004,
+   "rate_band": "z"
+  },
+  {
+   "id": "171198427975647247",
+   "fink_tags": [
+    "most_likely_sn"
+   ],
+   "n_points": 4,
+   "n_detections": 4,
+   "bands": "z",
+   "ra": 52.0775666272,
+   "dec": -26.6861868063,
+   "days_since_first": 49.6,
+   "days_since_last": 1.7,
+   "peak_mag": 21.59,
+   "latest_mag": 21.63,
+   "latest_band": "z",
+   "mag_per_day": 0.0,
+   "rate_band": "z"
+  },
+  {
+   "id": "171198428041183287",
+   "fink_tags": [
+    "most_likely_sn"
+   ],
+   "n_points": 4,
+   "n_detections": 4,
+   "bands": "z",
+   "ra": 53.6631864781,
+   "dec": -28.5003510011,
+   "days_since_first": 47.6,
+   "days_since_last": 1.7,
+   "peak_mag": 21.67,
+   "latest_mag": 22.13,
+   "latest_band": "z",
+   "mag_per_day": 0.005,
+   "rate_band": "z"
+  },
+  {
+   "id": "171198428062154792",
+   "fink_tags": [
+    "most_likely_sn"
+   ],
+   "n_points": 8,
+   "n_detections": 8,
+   "bands": "rz",
+   "ra": 53.6701153574,
+   "dec": -27.5062267883,
+   "days_since_first": 47.6,
+   "days_since_last": 1.7,
+   "peak_mag": 21.67,
+   "latest_mag": 21.99,
+   "latest_band": "z",
+   "mag_per_day": 0.006,
+   "rate_band": "z"
+  },
+  {
+   "id": "171202773252571154",
+   "fink_tags": [
+    "most_likely_sn"
+   ],
+   "n_points": 10,
+   "n_detections": 10,
+   "bands": "r",
+   "ra": 53.0531036986,
+   "dec": -26.800652409,
+   "days_since_first": 48.8,
+   "days_since_last": 1.7,
+   "peak_mag": 22.7,
+   "latest_mag": 23.06,
+   "latest_band": "r",
+   "mag_per_day": 0.001,
+   "rate_band": "r"
+  },
+  {
+   "id": "171207220490928557",
+   "fink_tags": [
+    "most_likely_sn"
+   ],
+   "n_points": 2,
+   "n_detections": 2,
+   "bands": "z",
+   "ra": 52.5966225422,
+   "dec": -29.8441557134,
+   "days_since_first": 47.6,
+   "days_since_last": 1.7,
+   "peak_mag": 22.25,
+   "latest_mag": 22.25,
+   "latest_band": "z",
+   "mag_per_day": -0.014,
+   "rate_band": "z"
+  },
+  {
+   "id": "171207220497219662",
+   "fink_tags": [
+    "most_likely_sn"
+   ],
+   "n_points": 7,
+   "n_detections": 7,
+   "bands": "iz",
+   "ra": 51.7609467655,
+   "dec": -29.5999034392,
+   "days_since_first": 47.6,
+   "days_since_last": 1.7,
+   "peak_mag": 22.15,
+   "latest_mag": 22.15,
+   "latest_band": "z",
+   "mag_per_day": -0.008,
+   "rate_band": "z"
+  },
+  {
+   "id": "171207220636680411",
+   "fink_tags": [
+    "most_likely_sn"
+   ],
+   "n_points": 5,
+   "n_detections": 5,
+   "bands": "z",
+   "ra": 54.7202127644,
+   "dec": -28.288205182,
+   "days_since_first": 47.6,
+   "days_since_last": 1.7,
+   "peak_mag": 21.32,
+   "latest_mag": 21.45,
+   "latest_band": "z",
+   "mag_per_day": 0.003,
+   "rate_band": "z"
+  },
+  {
+   "id": "171273167507554545",
+   "fink_tags": [
+    "most_likely_sn"
+   ],
+   "n_points": 6,
+   "n_detections": 6,
+   "bands": "iz",
+   "ra": 50.9377146362,
+   "dec": -28.1598635799,
+   "days_since_first": 30.6,
+   "days_since_last": 1.7,
+   "peak_mag": 22.13,
+   "latest_mag": 22.13,
+   "latest_band": "z",
+   "mag_per_day": -0.012,
+   "rate_band": "z"
+  },
+  {
+   "id": "171277669681332236",
+   "fink_tags": [
+    "most_likely_sn"
+   ],
+   "n_points": 27,
+   "n_detections": 27,
+   "bands": "irz",
+   "ra": 52.185241593,
+   "dec": -27.9248531864,
+   "days_since_first": 25.6,
+   "days_since_last": 1.7,
+   "peak_mag": 20.16,
+   "latest_mag": 20.4,
+   "latest_band": "r",
+   "mag_per_day": -0.009,
+   "rate_band": "i"
+  },
+  {
+   "id": "171277669910970407",
+   "fink_tags": [
+    "most_likely_sn"
+   ],
+   "n_points": 3,
+   "n_detections": 3,
+   "bands": "rz",
+   "ra": 54.3339749454,
+   "dec": -29.2677567525,
+   "days_since_first": 5.7,
+   "days_since_last": 1.7,
+   "peak_mag": 21.57,
+   "latest_mag": 21.57,
+   "latest_band": "z"
+  },
+  {
+   "id": "171277669920931930",
+   "fink_tags": [
+    "most_likely_sn"
+   ],
+   "n_points": 1,
+   "n_detections": 1,
+   "bands": "z",
+   "ra": 53.306313096,
+   "dec": -28.7258632901,
+   "days_since_first": 1.7,
+   "days_since_last": 1.7,
+   "peak_mag": 21.71,
+   "latest_mag": 21.71,
+   "latest_band": "z"
+  },
+  {
+   "id": "171277669963923506",
+   "fink_tags": [
+    "most_likely_sn"
+   ],
+   "n_points": 5,
+   "n_detections": 5,
+   "bands": "z",
+   "ra": 54.174269392,
+   "dec": -27.530011099,
+   "days_since_first": 23.6,
+   "days_since_last": 1.7,
+   "peak_mag": 21.93,
+   "latest_mag": 22.03,
+   "latest_band": "z",
+   "mag_per_day": 0.006,
+   "rate_band": "z"
+  },
+  {
+   "id": "171277669973360712",
+   "fink_tags": [
+    "most_likely_sn"
+   ],
+   "n_points": 2,
+   "n_detections": 2,
+   "bands": "rz",
+   "ra": 52.3797130567,
+   "dec": -27.1773696043,
+   "days_since_first": 5.7,
+   "days_since_last": 1.7,
+   "peak_mag": 22.17,
+   "latest_mag": 22.17,
+   "latest_band": "z"
+  },
+  {
+   "id": "171277670100762671",
+   "fink_tags": [
+    "most_likely_sn"
+   ],
+   "n_points": 2,
+   "n_detections": 2,
+   "bands": "z",
+   "ra": 53.4018597321,
+   "dec": -27.460582785,
+   "days_since_first": 23.6,
+   "days_since_last": 1.7,
+   "peak_mag": 21.6,
+   "latest_mag": 21.71,
+   "latest_band": "z",
+   "mag_per_day": 0.005,
+   "rate_band": "z"
+  },
+  {
+   "id": "171277695350997354",
+   "fink_tags": [
+    "most_likely_sn"
+   ],
+   "n_points": 1,
+   "n_detections": 1,
+   "bands": "z",
+   "ra": 51.8937361311,
+   "dec": -29.5535217922,
+   "days_since_first": 1.7,
+   "days_since_last": 1.7,
+   "peak_mag": 21.86,
+   "latest_mag": 21.86,
+   "latest_band": "z"
+  },
+  {
+   "id": "171281984483492762",
+   "fink_tags": [
+    "most_likely_sn"
+   ],
+   "n_points": 3,
+   "n_detections": 3,
+   "bands": "z",
+   "ra": 54.9463759082,
+   "dec": -28.7949362506,
+   "days_since_first": 30.6,
+   "days_since_last": 1.7,
+   "peak_mag": 22.2,
+   "latest_mag": 22.2,
+   "latest_band": "z",
+   "mag_per_day": -0.002,
+   "rate_band": "z"
+  },
+  {
+   "id": "171281984934379552",
+   "fink_tags": [
+    "most_likely_sn"
+   ],
+   "n_points": 3,
+   "n_detections": 3,
+   "bands": "z",
+   "ra": 51.0646118242,
+   "dec": -27.7851947587,
+   "days_since_first": 30.6,
+   "days_since_last": 1.7,
+   "peak_mag": 22.09,
+   "latest_mag": 22.09,
+   "latest_band": "z",
+   "mag_per_day": -0.007,
+   "rate_band": "z"
+  },
+  {
+   "id": "171312748263637052",
+   "fink_tags": [
+    "most_likely_sn"
+   ],
+   "n_points": 19,
+   "n_detections": 19,
+   "bands": "irz",
+   "ra": 51.6477935392,
+   "dec": -28.6855124902,
+   "days_since_first": 23.6,
+   "days_since_last": 1.7,
+   "peak_mag": 22.91,
+   "latest_mag": 23.39,
+   "latest_band": "r",
+   "mag_per_day": -0.024,
+   "rate_band": "i"
+  },
+  {
+   "id": "171312748383175047",
+   "fink_tags": [
+    "most_likely_sn"
+   ],
+   "n_points": 8,
+   "n_detections": 8,
+   "bands": "irz",
+   "ra": 54.1861159187,
+   "dec": -29.4147011789,
+   "days_since_first": 23.6,
+   "days_since_last": 1.7,
+   "peak_mag": 22.61,
+   "latest_mag": 22.81,
+   "latest_band": "r",
+   "mag_per_day": -0.053,
+   "rate_band": "i"
+  },
+  {
+   "id": "171312748450807846",
+   "fink_tags": [
+    "most_likely_sn"
+   ],
+   "n_points": 6,
+   "n_detections": 6,
+   "bands": "ir",
+   "ra": 51.7174147371,
+   "dec": -26.9499768962,
+   "days_since_first": 23.6,
+   "days_since_last": 1.7,
+   "peak_mag": 22.33,
+   "latest_mag": 22.34,
+   "latest_band": "r",
+   "mag_per_day": -0.03,
+   "rate_band": "r"
+  },
+  {
+   "id": "171312748973523018",
+   "fink_tags": [
+    "most_likely_sn"
+   ],
+   "n_points": 4,
+   "n_detections": 4,
+   "bands": "z",
+   "ra": 53.9953973485,
+   "dec": -28.4392918397,
+   "days_since_first": 23.6,
+   "days_since_last": 1.7,
+   "peak_mag": 21.71,
+   "latest_mag": 21.88,
+   "latest_band": "z",
+   "mag_per_day": 0.007,
+   "rate_band": "z"
+  }
+ ],
+ "policies": {
+  "random": {
+   "picks": [
+    {
+     "id": "313774266976305153",
+     "reason": "random"
+    },
+    {
+     "id": "171277669963923506",
+     "reason": "random"
+    },
+    {
+     "id": "171391894824157233",
+     "reason": "random"
+    },
+    {
+     "id": "171207220490928557",
+     "reason": "random"
+    },
+    {
+     "id": "171141216561791035",
+     "reason": "random"
+    }
+   ]
+  },
+  "brightest": {
+   "picks": [
+    {
+     "id": "313774266976305153",
+     "reason": "latest mag 18.35"
+    },
+    {
+     "id": "171141216594821185",
+     "reason": "latest mag 19.01"
+    },
+    {
+     "id": "313950161022222451",
+     "reason": "latest mag 19.56"
+    },
+    {
+     "id": "171185232017883243",
+     "reason": "latest mag 19.85"
+    },
+    {
+     "id": "313950161457905784",
+     "reason": "latest mag 19.95"
+    }
+   ]
+  },
+  "rising": {
+   "picks": [
+    {
+     "id": "171391894755475497",
+     "reason": "-0.129 mag/day"
+    },
+    {
+     "id": "313950161457905784",
+     "reason": "-0.098 mag/day"
+    },
+    {
+     "id": "171352332852265094",
+     "reason": "-0.08 mag/day"
+    },
+    {
+     "id": "171387501155975184",
+     "reason": "0.021 mag/day"
+    },
+    {
+     "id": "171391894740795501",
+     "reason": "0.098 mag/day"
+    }
+   ]
+  }
+ }
+}
