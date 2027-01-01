@@ -1,13 +1,13 @@
 # Scoreboard
 
-Updated 2026-12-31 20:50 UTC. 15 nights logged; 0 candidates now have a TNS class.
+Updated 2027-01-01 21:13 UTC. 16 nights logged; 0 candidates now have a TNS class.
 
 | Policy | Nights | Picks | Picks brighter than 20 mag | Picks later classified | Rare classes found |
 | --- | --- | --- | --- | --- | --- |
-| brightest | 14 | 70 | 65 | 0 | 0 |
+| brightest | 15 | 75 | 70 | 0 | 0 |
 | llm | 13 | 45 | 9 | 0 | 0 |
-| random | 14 | 70 | 12 | 0 | 0 |
-| rising | 14 | 60 | 2 | 0 | 0 |
+| random | 15 | 75 | 12 | 0 | 0 |
+| rising | 15 | 65 | 3 | 0 | 0 |
 
 ## LLM beliefs: picked vs skipped objects
 
